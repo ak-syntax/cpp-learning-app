@@ -25,3 +25,21 @@ user/android/local.properties
 # OS files
 .DS_Store
 Thumbs.db
+# Local backups and temporary files
+*backup*/
+*backup*
+*.bak
+*.bak.*
+*.before-*
+npm
+
+# Local backup data
+data/backup-before-tiptap/
+
+# Local agent configuration
+.kilo/
+
+# Editor and source backups
+admin/package-before-tiptap/
+user/src/*.bak*
+user/src/*.before_*

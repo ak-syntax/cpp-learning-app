@@ -6,7 +6,11 @@ type Chapter = {
     title: string;
 };
 
-function ChapterList() {
+type ChapterListProps = {
+    onSelectLesson: (lessonId: number) => void;
+};
+
+function ChapterList({ onSelectLesson }: ChapterListProps) {
     const [chapters, setChapters] = useState<Chapter[]>([]);
     const [selectedChapterId, setSelectedChapterId] = useState<number | null>(
         
@@ -65,7 +69,7 @@ function ChapterList() {
                         </button>
 
                         {selectedChapterId === chapter.id && (
-                            <LessonList chapterId={chapter.id} />
+                            <LessonList chapterId={chapter.id} onSelectLesson={onSelectLesson} />
                         )}
                     </li>
                 ))}

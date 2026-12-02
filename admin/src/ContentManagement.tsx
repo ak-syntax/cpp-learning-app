@@ -1,7 +1,12 @@
-import ChapterForm from "./ChapterForm";
+﻿import ChapterForm from "./ChapterForm";
 import LessonForm from "./LessonForm";
+import type { Lesson } from "./editor/types";
 
-function ContentManagement() {
+type Props = {
+    onOpenLesson: (lesson: Lesson) => void;
+};
+
+function ContentManagement({ onOpenLesson }: Props) {
     return (
         <div>
             <h1 style={{ textAlign: "center" }}>
@@ -24,12 +29,8 @@ function ContentManagement() {
                     <ChapterForm />
                 </section>
 
-                <section
-                    style={{
-                        padding: "24px"
-                    }}
-                >
-                    <LessonForm />
+                <section style={{ padding: "24px" }}>
+                    <LessonForm onOpenLesson={onOpenLesson} />
                 </section>
             </div>
         </div>

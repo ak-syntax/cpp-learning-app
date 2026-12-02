@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02T19:06:12.062Z",
+  "lessons": [
+    {
+      "id": 1,
+      "chapter_id": 1,
+      "title": "my first lesson",
+      "file": "my first lesson.json",
+      "fingerprint": "ee8464cb0c7666a72c734d4c18af9653c40214ed04900797d531b0301d237ab4"
+    },
+    {
+      "id": 2,
+      "chapter_id": 1,
+      "title": "Structure of a C++ Program",
+      "file": "Structure of a C++ Program.json",
+      "fingerprint": "371ede4125cf0cb727548a41b3d4bb2f8ec0db327dfc011247306e09d7fe9387"
+    }
+  ]
+}

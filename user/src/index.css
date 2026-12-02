@@ -1,111 +1,215 @@
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2937;
+  background: #f5f7fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+  font-optical-sizing: auto;
+  font-weight: 400;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
+* {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
 }
 
 h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
+h2,
+h3,
 p {
-  margin: 0;
+  margin-top: 0;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+/* Coming Soon screen */
+.coming-soon-screen {
+    min-height: 100vh;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+.coming-soon-screen .app-topbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.coming-soon-screen .app-topbar button {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color, #333);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.coming-soon-screen .app-topbar h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.coming-soon-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 65vh;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+.coming-soon-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border: 1px solid #3f8f68;
+    border-radius: 20px;
+    background: #173c2b;
+    color: #8ce5b0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.coming-soon-content h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.coming-soon-content p {
+    max-width: 360px;
+    margin: 0;
+    color: var(--text-secondary, #a0a0a0);
+    line-height: 1.6;
+}
+
+.coming-soon-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border: 1px solid #3f8f68;
+    border-radius: 999px;
+    background: #173c2b;
+    color: #8ce5b0;
+    font-size: 13px;
+    font-weight: 700;
+}
+/* Coming Soon overlay: preserve the lesson behind it */
+.coming-soon-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    overflow-y: auto;
+    background: rgba(10, 12, 16, 0.96);
+}
+
+.coming-soon-panel {
+    width: 100%;
+    min-height: 100%;
+    background: var(--app-background, #111318);
+}
+
+.coming-soon-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color, #333);
+    background: var(--app-background, #111318);
+}
+
+.coming-soon-header button {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color, #444);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.coming-soon-header h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+
+
+/* Native Tiptap lesson content */
+.lesson-content blockquote {
+    margin: 20px 0;
+    padding: 12px 20px;
+    border-left: 3px solid #6b9bfa;
+    border-radius: 0 6px 6px 0;
+    background: #f5f8ff;
+    color: #526078;
+}
+
+.lesson-content pre {
+    padding: 18px;
+    overflow-x: auto;
+    border-radius: 9px;
+    background: #182230;
+    color: #f8fafc;
+}
+
+.lesson-content pre code {
+    font-family: Consolas, monospace;
+    color: inherit;
+}
+
+.lesson-content code {
+    font-family: Consolas, monospace;
+}
+
+.lesson-content ul[data-type="taskList"] {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 18px;
+}
+
+.lesson-content ul[data-type="taskList"] > li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    list-style: none;
+}
+
+.lesson-content ul[data-type="taskList"] > li::marker {
+    content: "";
+}
+
+.lesson-content ul[data-type="taskList"] > li > label {
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.lesson-content ul[data-type="taskList"] > li > div {
+    flex: 1;
+    min-width: 0;
 }

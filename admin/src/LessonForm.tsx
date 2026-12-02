@@ -1,19 +1,16 @@
 import { useEffect, useState } from "react";
-import LessonContentEditor from "./LessonContentEditor";
+import type { Lesson } from "./editor/types";
 
 type Chapter = {
     id: number;
     title: string;
 };
 
-type Lesson = {
-    id: number;
-    chapter_id: number;
-    title: string;
-    content: string;
+type Props = {
+    onOpenLesson: (lesson: Lesson) => void;
 };
 
-function LessonForm() {
+function LessonForm({ onOpenLesson }: Props) {
     const [chapters, setChapters] = useState<Chapter[]>([]);
     const [lessons, setLessons] = useState<Lesson[]>([]);
 
@@ -25,8 +22,6 @@ function LessonForm() {
         useState<number | null>(null);
 
     const [title, setTitle] = useState("");
-    const [contentLesson, setContentLesson] =
-    useState<Lesson | null>(null);
 
     async function loadData() {
         const chapterResponse = await fetch(
@@ -34,6 +29,7 @@ function LessonForm() {
         );
 
         if (!chapterResponse.ok) {
+            alert("Failed to load chapters.");
             return;
         }
 
@@ -47,6 +43,7 @@ function LessonForm() {
         );
 
         if (!lessonResponse.ok) {
+            alert("Failed to load lessons.");
             return;
         }
 
@@ -57,35 +54,7 @@ function LessonForm() {
     }
 
     useEffect(() => {
-        async function initializeData() {
-            const chapterResponse = await fetch(
-                "http://localhost:3000/api/chapters"
-            );
-
-            if (!chapterResponse.ok) {
-                return;
-            }
-
-            const chapterData: Chapter[] =
-                await chapterResponse.json();
-
-            setChapters(chapterData);
-
-            const lessonResponse = await fetch(
-                "http://localhost:3000/api/lessons"
-            );
-
-            if (!lessonResponse.ok) {
-                return;
-            }
-
-            const lessonData: Lesson[] =
-                await lessonResponse.json();
-
-            setLessons(lessonData);
-        }
-
-        initializeData();
+        void loadData();
     }, []);
 
     function openCreateForm(chapterId: number) {
@@ -95,12 +64,12 @@ function LessonForm() {
         setShowForm(true);
     }
 
-   function openEditForm(lesson: Lesson) {
-    setFormChapterId(lesson.chapter_id);
-    setEditingLessonId(lesson.id);
-    setTitle(lesson.title);
-    setShowForm(true);
-}
+    function openEditForm(lesson: Lesson) {
+        setFormChapterId(lesson.chapter_id);
+        setEditingLessonId(lesson.id);
+        setTitle(lesson.title);
+        setShowForm(true);
+    }
 
     function closeForm() {
         setShowForm(false);
@@ -109,69 +78,75 @@ function LessonForm() {
         setTitle("");
     }
 
-   async function handleSubmit(event: React.FormEvent) {
-    event.preventDefault();
+    async function handleSubmit(event: React.FormEvent) {
+        event.preventDefault();
 
-    if (!formChapterId || !title.trim()) {
-        return;
-    }
-
-    if (editingLessonId !== null) {
-        const lessonToUpdate = lessons.find(
-            (lesson) => lesson.id === editingLessonId
-        );
-
-        const response = await fetch(
-            `http://localhost:3000/api/lessons/${editingLessonId}`,
-            {
-                method: "PUT",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    chapter_id: formChapterId,
-                    title: title.trim(),
-                    content: lessonToUpdate?.content ?? ""
-                })
-            }
-        );
-
-        if (!response.ok) {
-            alert("Failed to update lesson.");
+        if (formChapterId === null || !title.trim()) {
             return;
         }
-    } else {
-        const response = await fetch(
-            "http://localhost:3000/api/lessons",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    chapter_id: formChapterId,
-                    title: title.trim(),
-                    content: ""
-                })
+
+        if (editingLessonId !== null) {
+            const lessonToUpdate = lessons.find(
+                (lesson) => lesson.id === editingLessonId
+            );
+
+            const response = await fetch(
+                `http://localhost:3000/api/lessons/${editingLessonId}`,
+                {
+                    method: "PUT",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        chapter_id: formChapterId,
+                        title: title.trim(),
+                        content: lessonToUpdate?.content ?? { type: "doc", content: [] }
+                    })
+                }
+            );
+
+            if (!response.ok) {
+                alert("Failed to update lesson.");
+                return;
             }
-        );
+        } else {
+            const response = await fetch(
+                "http://localhost:3000/api/lessons",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        chapter_id: formChapterId,
+                        title: title.trim(),
+                        content: { type: "doc", content: [] }
+                    })
+                }
+            );
 
-        if (!response.ok) {
-            alert("Failed to create lesson.");
-            return;
+            if (!response.ok) {
+                alert("Failed to create lesson.");
+                return;
+            }
         }
-    }
 
-    closeForm();
-    await loadData();
-}
+        closeForm();
+        await loadData();
+    }
 
     async function handleDeleteLesson(lessonId: number) {
+        const confirmed = window.confirm(
+            "Delete this lesson permanently?"
+        );
+
+        if (!confirmed) {
+            return;
+        }
+
         const response = await fetch(
             `http://localhost:3000/api/lessons/${lessonId}`,
-            {
-                method: "DELETE"
-            }
+            { method: "DELETE" }
         );
 
         if (!response.ok) {
@@ -186,31 +161,19 @@ function LessonForm() {
         await loadData();
     }
 
-    if (contentLesson !== null) {
-    return (
-        <LessonContentEditor
-    lesson={contentLesson}
-    onBack={() => setContentLesson(null)}
-/>
-    );
-}
-
     return (
         <section>
             <h2>Lessons</h2>
 
             {chapters.map((chapter) => {
                 const chapterLessons = lessons.filter(
-                    (lesson) =>
-                        lesson.chapter_id === chapter.id
+                    (lesson) => lesson.chapter_id === chapter.id
                 );
 
                 return (
                     <div
                         key={chapter.id}
-                        style={{
-                            marginBottom: "24px"
-                        }}
+                        style={{ marginBottom: "24px" }}
                     >
                         <div
                             style={{
@@ -240,70 +203,44 @@ function LessonForm() {
                                         key={lesson.id}
                                         style={{
                                             display: "flex",
-                                            justifyContent:
-                                                "space-between",
+                                            justifyContent: "space-between",
                                             alignItems: "center",
                                             padding: "12px",
                                             marginBottom: "8px",
-                                            border:
-                                                "1px solid #d1d5db",
+                                            border: "1px solid #d1d5db",
                                             borderRadius: "6px"
                                         }}
                                     >
-                                        <strong>
-                                            {lesson.title}
-                                        </strong>
+                                        <strong>{lesson.title}</strong>
 
                                         <div>
-    <button
-        type="button"
-        onClick={() =>
-            openEditForm(lesson)
-        }
-    >
-        Edit
-    </button>
+                                            <button
+                                                type="button"
+                                                onClick={() =>
+                                                    openEditForm(lesson)
+                                                }
+                                            >
+                                                Edit
+                                            </button>
 
-    <button
-        type="button"
-        onClick={() =>
-            handleDeleteLesson(lesson.id)
-        }
-    >
-        Delete
-    </button>
+                                            <button
+                                                type="button"
+                                                onClick={() =>
+                                                    void handleDeleteLesson(lesson.id)
+                                                }
+                                            >
+                                                Delete
+                                            </button>
 
-    <button
-    type="button"
-  onClick={async () => {
-    const response = await fetch(
-        "http://localhost:3000/api/lessons"
-    );
-
-    if (!response.ok) {
-        alert("Failed to load lesson content.");
-        return;
-    }
-
-    const latestLessons: Lesson[] =
-        await response.json();
-
-    const latestLesson = latestLessons.find(
-        (item) => item.id === lesson.id
-    );
-
-    if (!latestLesson) {
-        alert("Failed to load lesson content.");
-        return;
-    }
-
-    setLessons(latestLessons);
-    setContentLesson(latestLesson);
-}}
->
-    Content
-</button>
-</div>
+                                            <button
+                                                type="button"
+                                                onClick={() =>
+                                                    onOpenLesson(lesson)
+                                                }
+                                            >
+                                                Content
+                                            </button>
+                                        </div>
                                     </div>
                                 ))}
                             </div>
@@ -329,27 +266,19 @@ function LessonForm() {
 
                     <form onSubmit={handleSubmit}>
                         <div>
-                            <label>
-                                Lesson title
-                            </label>
+                            <label>Lesson title</label>
 
                             <input
                                 type="text"
                                 value={title}
                                 onChange={(event) =>
-                                    setTitle(
-                                        event.target.value
-                                    )
+                                    setTitle(event.target.value)
                                 }
                                 placeholder="Enter lesson title"
                             />
                         </div>
 
-                        <div
-                            style={{
-                                marginTop: "16px"
-                            }}
-                        >
+                        <div style={{ marginTop: "16px" }}>
                             <button
                                 type="button"
                                 onClick={closeForm}

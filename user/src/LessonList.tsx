@@ -1,111 +1,93 @@
 import { useEffect, useState } from "react";
-import LessonView from "./LessonView";
 
 type Lesson = {
     id: number;
     chapter_id: number;
     title: string;
-    content: string;
 };
 
 type LessonListProps = {
     chapterId: number;
+    onSelectLesson: (lessonId: number) => void;
 };
 
-function LessonList({ chapterId }: LessonListProps) {
+function LessonList({ chapterId, onSelectLesson }: LessonListProps) {
     const [lessons, setLessons] = useState<Lesson[]>([]);
-    const [selectedLessonId, setSelectedLessonId] = useState<number | null>(
-        null
-    );
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
 
- useEffect(() => {
-    async function loadLessons() {
-        setSelectedLessonId(null);
-        setLoading(true);
-       setError("");
-       setLessons([]);
+    useEffect(() => {
+        let cancelled = false;
 
-        try {
-            const response = await fetch(
-                `http://localhost:3000/api/lessons/chapter/${chapterId}`
-            );
+        async function loadLessons() {
+            setLoading(true);
+            setError("");
+            setLessons([]);
 
-            if (!response.ok) {
-                setError("Failed to load lessons.");
-                setLoading(false);
-                return;
+            try {
+                const response = await fetch(
+                    `http://localhost:3000/api/lessons/chapter/${chapterId}`
+                );
+
+                if (!response.ok) {
+                    throw new Error("Failed to load lessons.");
+                }
+
+                const data: Lesson[] = await response.json();
+
+                if (!cancelled) {
+                    setLessons(data);
+                }
+            } catch {
+                if (!cancelled) {
+                    setError("Unable to load lessons.");
+                }
+            } finally {
+                if (!cancelled) {
+                    setLoading(false);
+                }
             }
-
-            const data: Lesson[] = await response.json();
-
-            setLessons(data);
-            setLoading(false);
-        } catch {
-            setError("Unable to connect to the server.");
-            setLoading(false);
         }
-    }
 
-    loadLessons();
-}, [chapterId]);
+        loadLessons();
 
-if (loading) {
-    return (
-        <div>
-            <h3>Lessons</h3>
-            <p>Loading lessons...</p>
-        </div>
-    );
-}
+        return () => {
+            cancelled = true;
+        };
+    }, [chapterId]);
 
-if (error) {
-    return (
-        <div>
-            <h3>Lessons</h3>
-            <p>{error}</p>
-
-            <button onClick={() => window.location.reload()}>
-                Retry
-            </button>
-        </div>
-    );
-}
-
-if (lessons.length === 0) {
-    return (
-        <div>
-            <h3>Lessons</h3>
-            <p>No lessons available in this chapter.</p>
-        </div>
-    );
-}
-const selectedLesson = lessons.find(
-    (lesson) => lesson.id === selectedLessonId
-);
     return (
         <div>
             <h3>Lessons</h3>
 
-            <ul>
-                {lessons.map((lesson) => (
-                    <li key={lesson.id}>
-                        <button
-                           onClick={() =>
-    setSelectedLessonId(
-        selectedLessonId === lesson.id ? null : lesson.id
-    )
-}
-                        >
-                            {lesson.title}
-                        </button>
-                    </li>
-                ))}
-            </ul>
+            {loading && <p>Loading lessons...</p>}
 
-            {selectedLesson && (
-                <LessonView lesson={selectedLesson} />
+            {error && (
+                <div>
+                    <p>{error}</p>
+                    <button onClick={() => window.location.reload()}>
+                        Retry
+                    </button>
+                </div>
+            )}
+
+            {!loading && !error && lessons.length === 0 && (
+                <p>No lessons available in this chapter.</p>
+            )}
+
+            {!loading && !error && lessons.length > 0 && (
+                <ul>
+                    {lessons.map((lesson) => (
+                        <li key={lesson.id}>
+                            <button
+                                type="button"
+                                onClick={() => onSelectLesson(lesson.id)}
+                            >
+                                {lesson.title}
+                            </button>
+                        </li>
+                    ))}
+                </ul>
             )}
         </div>
     );

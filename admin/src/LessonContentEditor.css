@@ -1,0 +1,72 @@
+﻿.lesson-content-editor {
+    width: 100%;
+}
+
+.lesson-content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.lesson-content-header h2 {
+    margin: 0 0 6px;
+}
+
+.lesson-content-header p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.lesson-content-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.lesson-content-document {
+    min-height: 600px;
+    padding: 32px;
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.lesson-content-document .tiptap {
+    min-height: 540px;
+    outline: none;
+    line-height: 1.6;
+}
+
+.lesson-content-document .tiptap p {
+    margin: 12px 0;
+}
+
+.lesson-content-document .tiptap h1,
+.lesson-content-document .tiptap h2,
+.lesson-content-document .tiptap h3 {
+    margin-top: 24px;
+}
+
+.lesson-content-document .tiptap ul,
+.lesson-content-document .tiptap ol {
+    padding-left: 28px;
+}
+
+.lesson-content-document .tiptap blockquote {
+    border-left: 3px solid #aaa;
+    padding-left: 16px;
+    color: #666;
+}
+
+.lesson-content-document .tiptap pre {
+    background: #f1f1f1;
+    padding: 16px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.lesson-content-error {
+    color: #dc2626;
+    margin-bottom: 12px;
+}
