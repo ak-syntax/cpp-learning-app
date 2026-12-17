@@ -15,6 +15,8 @@ import { Table } from "@tiptap/extension-table";
 import TableRow from "@tiptap/extension-table-row";
 import TableHeader from "@tiptap/extension-table-header";
 import TableCell from "@tiptap/extension-table-cell";
+import { LessonIllustration } from "./lessonIllustration";
+import { LessonVideoBlock } from "./lessonVideoBlock";
 
 const LessonFormatting = Extension.create({
     name: "lessonFormatting",
@@ -86,5 +88,10 @@ export const lessonExtensions = [
     Table.configure({ resizable: true }),
     TableRow,
     TableHeader,
-    TableCell
+    TableCell,
+    LessonIllustration,
+    LessonVideoBlock,
 ];
+
+
+

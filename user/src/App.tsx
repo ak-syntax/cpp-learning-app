@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import ChapterList from "./ChapterList";
 import LessonView from "./LessonView";
 import "./App.css";
+import { API_BASE_URL } from "./api";
 
 type Tab = "home" | "learn" | "exams";
 
@@ -10,7 +11,7 @@ type Lesson = {
     id: number;
     chapter_id: number;
     title: string;
-    content: string;
+    content: string | { type: "doc"; content: any[] };
 };
 function App() {
     const [activeTab, setActiveTab] = useState<Tab>("home");
@@ -26,7 +27,7 @@ function App() {
 
         try {
             const response = await fetch(
-                `http://localhost:3000/api/lessons/${lessonId}`
+                `${API_BASE_URL}/api/lessons/${lessonId}`
             );
 
             if (!response.ok) {
@@ -42,7 +43,6 @@ function App() {
         }
     }
 
-
     useEffect(() => {
     const openComingSoon = () => {
         setShowComingSoon(true);
@@ -53,7 +53,9 @@ function App() {
     return () => {
         window.removeEventListener("cpp-open-coming-soon", openComingSoon);
     };
-}, []);return (
+}, []);
+
+    return (
         <div className="app-shell">
 
 
@@ -66,7 +68,7 @@ function App() {
                                 onClick={() => setShowComingSoon(false)}
                                 aria-label="Go back to lesson"
                             >
-                                â† Back
+                                Ã¢â€ Â Back
                             </button>
                             <h1>Run Code</h1>
                         </header>
@@ -223,3 +225,7 @@ function App() {
 }
 
 export default App;
+
+
+
+

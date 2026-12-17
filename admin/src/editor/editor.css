@@ -1,4 +1,4 @@
-﻿.full-editor {
+.full-editor {
     --editor-accent: #2563eb;
     --editor-text: #202938;
     --editor-muted: #778195;
@@ -282,7 +282,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    min-width: max-content;
+    min-width: 100%;
     padding: 0 17px;
     border-right: 1px solid var(--editor-border);
 }
@@ -483,6 +483,11 @@
     max-width: 100%;
     height: auto;
     border-radius: 5px;
+}
+
+.editor-document .tiptap .tableWrapper {
+    max-width: 100%;
+    overflow-x: auto;
 }
 
 .editor-document .tiptap table {
@@ -1015,4 +1020,2438 @@
     font-weight: normal;
     user-select: none;
     pointer-events: none;
+}
+/* General Insert ribbon */
+.insert-ribbon {
+    position: relative;
+    z-index: 20;
+}
+
+.insert-ribbon-button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 35px;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    color: #252525;
+    cursor: pointer;
+}
+
+.insert-ribbon-button:hover {
+    background: #f0f2f5;
+    border-color: #d7dce2;
+}
+
+.insert-table-picker {
+    position: relative;
+}
+
+.insert-table-menu {
+    position: absolute;
+    top: 42px;
+    left: 0;
+    width: 230px;
+    padding: 12px;
+    background: white;
+    border: 1px solid #d7dce2;
+    border-radius: 7px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+.insert-table-menu-title {
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.insert-table-size {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.insert-table-grid-row {
+    display: flex;
+    gap: 3px;
+}
+
+.insert-table-grid-cell {
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    border: 1px solid #cbd2dc;
+    border-radius: 2px;
+    background: white;
+    cursor: pointer;
+}
+
+.insert-table-grid-cell.selected {
+    background: #c9dcff;
+    border-color: #5489d6;
+}
+
+.insert-table-size-label {
+    margin-top: 9px;
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+}
+
+.insert-table-header-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 12px;
+    padding-top: 9px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.insert-tool-minus {
+    margin-left: -8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Insert ribbon: fixed layout, no horizontal scrolling */
+.editor-ribbon.insert-ribbon {
+    overflow: visible;
+    overflow-x: visible;
+    overflow-y: visible;
+    position: relative;
+    z-index: 100;
+    flex-wrap: nowrap;
+}
+
+/* Keep the ribbon groups from expanding */
+.insert-ribbon .ribbon-group {
+    flex-shrink: 0;
+}
+
+/* Table picker overlay */
+.insert-table-picker {
+    position: relative;
+    overflow: visible;
+}
+
+.insert-table-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 230px;
+    z-index: 1000;
+}
+
+/* Table right-click context menu */
+.table-context-area {
+    position: relative;
+}
+
+.table-context-menu {
+    position: fixed;
+    z-index: 10000;
+    width: 240px;
+    max-height: min(390px, calc(100vh - 20px));
+    overflow-y: auto;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    box-shadow: 0 8px 28px rgba(16, 24, 40, 0.18);
+    color: #273244;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.table-context-heading {
+    padding: 8px 10px;
+    color: #667085;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.table-context-menu button {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: #273244;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+}
+
+.table-context-menu button:hover:not(:disabled) {
+    background: #f0f4fa;
+}
+
+.table-context-menu button:disabled {
+    color: #aab2bf;
+    cursor: not-allowed;
+}
+
+.table-context-menu .table-context-danger {
+    color: #c43232;
+}
+
+.table-context-menu .table-context-danger:disabled {
+    color: #c9a5a5;
+}
+
+.table-context-separator {
+    height: 1px;
+    margin: 5px 4px;
+    background: #e8ebf0;
+}
+
+/* WPS-style table add controls */
+.table-add-control {
+    position: fixed;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+    transition: background 120ms ease, transform 120ms ease;
+}
+
+.table-add-control:hover {
+    background: #174bb5;
+    transform: scale(1.12);
+}
+
+.table-add-control:active {
+    transform: scale(0.96);
+}
+
+
+
+/* Individual table insertion button dimensions */
+.table-add-column {
+    width: 45px;
+    height: 90px;
+}
+
+.table-add-row {
+    width: 90px;
+    height: 45px;
+}
+
+/* Native ProseMirror table column resizing */
+.editor-document .tiptap .column-resize-handle {
+    position: absolute;
+    top: 0;
+    right: -2px;
+    bottom: -2px;
+    width: 4px;
+    z-index: 20;
+    background: #3b82f6;
+    pointer-events: none;
+}
+
+.editor-document .tiptap.resize-cursor,
+.editor-document .tiptap .resize-cursor {
+    cursor: col-resize !important;
+}
+
+
+
+
+/* General Insert ribbon: one horizontal row */
+.editor-ribbon.insert-ribbon {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    overflow-x: auto;
+    overflow-y: visible;
+    min-height: 99px;
+    scrollbar-width: thin;
+}
+
+.insert-ribbon .ribbon-group {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 90px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-right: 1px solid var(--editor-border);
+}
+
+.insert-ribbon .ribbon-tools {
+    flex: 1;
+    width: auto;
+}
+
+.insert-ribbon .ribbon-group-title {
+    display: block;
+    white-space: nowrap;
+    color: #98a2b3;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .35px;
+    text-transform: uppercase;
+}
+
+/* General Insert tool controls */
+.insert-ribbon .insert-tool {
+    min-width: 58px;
+    min-height: 48px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    padding: 4px 6px;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.insert-ribbon .ribbon-tools {
+    flex: 1;
+    width: auto;
+    justify-content: center;
+    gap: 4px;
+}
+
+.insert-symbol-button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    color: #344054;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.insert-symbol-button:hover {
+    background: #f0f2f5;
+    border-color: #d7dce2;
+}
+
+/* Insert ribbon: fixed, no scrolling */
+.editor-ribbon.insert-ribbon {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    overflow: visible;
+    width: 100%;
+    min-height: 80px;
+    scrollbar-width: none;
+}
+
+.insert-ribbon .ribbon-group {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 100px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+}
+
+.insert-ribbon .ribbon-tools {
+    flex: 1;
+    width: auto;
+    justify-content: center;
+}
+
+.insert-table-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(16, 24, 40, 0.48);
+}
+
+.insert-table-modal {
+    width: min(440px, 100%);
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #d0d5dd;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(16, 24, 40, 0.24);
+}
+
+.insert-table-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.insert-table-modal-header h2 {
+    margin: 0;
+    color: #101828;
+    font-size: 19px;
+    font-weight: 650;
+}
+
+.insert-table-modal-header p {
+    margin: 6px 0 0;
+    color: #667085;
+    font-size: 13px;
+}
+
+.insert-table-close {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #667085;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.insert-table-close:hover {
+    background: #f2f4f7;
+}
+
+.insert-table-modal .insert-table-size {
+    align-items: center;
+    gap: 4px;
+}
+
+.insert-table-modal .insert-table-grid-row {
+    display: flex;
+    gap: 4px;
+}
+
+.insert-table-modal .insert-table-grid-cell {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #d0d5dd;
+    border-radius: 3px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.insert-table-modal .insert-table-grid-cell:hover,
+.insert-table-modal .insert-table-grid-cell.selected {
+    border-color: #2563eb;
+    background: #dbeafe;
+}
+
+.insert-table-modal .insert-table-size-label {
+    margin-top: 12px;
+    color: #344054;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.insert-table-modal .insert-table-header-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #344054;
+    font-size: 13px;
+}
+
+.insert-table-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #eaecf0;
+}
+
+.insert-table-cancel,
+.insert-table-confirm {
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.insert-table-cancel {
+    border: 1px solid #d0d5dd;
+    background: #fff;
+    color: #344054;
+}
+
+.insert-table-confirm {
+    border: 1px solid #2563eb;
+    background: #2563eb;
+    color: #fff;
+}
+
+/* Insert ribbon: fixed, no scrolling */
+.editor-ribbon.insert-ribbon {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    overflow: visible;
+    width: 100%;
+    min-height: 80px;
+    scrollbar-width: none;
+}
+
+.insert-ribbon .ribbon-group {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 100px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+}
+
+.insert-ribbon .ribbon-tools {
+    flex: 1;
+    width: auto;
+    justify-content: center;
+}
+
+.insert-table-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(16, 24, 40, 0.48);
+}
+
+.insert-table-modal {
+    width: min(440px, 100%);
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #d0d5dd;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(16, 24, 40, 0.24);
+}
+
+.insert-table-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.insert-table-modal-header h2 {
+    margin: 0;
+    color: #101828;
+    font-size: 19px;
+    font-weight: 650;
+}
+
+.insert-table-modal-header p {
+    margin: 6px 0 0;
+    color: #667085;
+    font-size: 13px;
+}
+
+.insert-table-close {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #667085;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.insert-table-close:hover {
+    background: #f2f4f7;
+}
+
+.insert-table-modal .insert-table-size {
+    align-items: center;
+    gap: 4px;
+}
+
+.insert-table-modal .insert-table-grid-row {
+    display: flex;
+    gap: 4px;
+}
+
+.insert-table-modal .insert-table-grid-cell {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #d0d5dd;
+    border-radius: 3px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.insert-table-modal .insert-table-grid-cell:hover,
+.insert-table-modal .insert-table-grid-cell.selected {
+    border-color: #2563eb;
+    background: #dbeafe;
+}
+
+.insert-table-modal .insert-table-size-label {
+    margin-top: 12px;
+    color: #344054;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.insert-table-modal .insert-table-header-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #344054;
+    font-size: 13px;
+}
+
+.insert-table-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #eaecf0;
+}
+
+.insert-table-cancel,
+.insert-table-confirm {
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.insert-table-cancel {
+    border: 1px solid #d0d5dd;
+    background: #fff;
+    color: #344054;
+}
+
+.insert-table-confirm {
+    border: 1px solid #2563eb;
+    background: #2563eb;
+    color: #fff;
+}
+
+/* Anchor table popup to the Table button */
+.insert-table-backdrop {
+    display: block;
+    padding: 0;
+    background: transparent;
+}
+
+.insert-table-modal {
+    width: min(440px, calc(100vw - 24px));
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+}
+
+
+/* Admin editor table borders */
+.editor-document .tiptap .tableWrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.editor-document .tiptap table {
+    width: max-content;
+    min-width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    table-layout: auto;
+    margin: 20px 0;
+    border: 1px solid #98a2b3 !important;
+}
+
+.editor-document .tiptap table td,
+.editor-document .tiptap table th {
+    min-width: 100px;
+    padding: 10px;
+    border: 1px solid #98a2b3 !important;
+    vertical-align: top;
+    background-clip: padding-box;
+}
+
+.editor-document .tiptap table th {
+    background-color: #f2f4f7 !important;
+    font-weight: 650;
+}
+
+.editor-document .tiptap table .selectedCell {
+    background-color: #dbeafe !important;
+}
+
+/* Use the full available editor workspace */
+.editor-workspace {
+    padding: 0 !important;
+}
+
+.editor-document {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 100%;
+    box-sizing: border-box;
+}
+
+/* Page layout: preserve the sheet, use consistent inner working space */
+.editor-workspace {
+    padding: 24px !important;
+}
+
+.editor-document {
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+}
+
+.editor-document .tiptap {
+    padding: 16px !important;
+    box-sizing: border-box;
+}
+
+/* Keep complete component edges visible while scrolling */
+.editor-document .tiptap .tableWrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+/* Keep resized table edges reachable on both sides */
+.editor-document .tiptap .tableWrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow: auto !important;
+    direction: rtl;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+.editor-document .tiptap .tableWrapper > table {
+    direction: ltr;
+    margin-right: 0;
+}
+
+/* Permanent table resize overflow fix */
+.editor-document .tiptap .tableWrapper {
+    direction: ltr !important;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+}
+
+.editor-document .tiptap .tableWrapper > table {
+    direction: ltr !important;
+    margin-left: 0 !important;
+}
+
+/* Insert ribbon: illustration picker */
+.insert-ribbon .ribbon-group {
+    position: relative;
+}
+
+.insert-shapes-picker {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 10020;
+    width: 310px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid #dfe4ec;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(20, 30, 50, .16);
+}
+
+.insert-shapes-picker-title {
+    margin-bottom: 10px;
+    color: #202938;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.insert-shapes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.insert-shapes-grid button {
+    min-width: 0;
+    min-height: 66px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 1px solid #e5e8ee;
+    border-radius: 7px;
+    background: #fff;
+    color: #334155;
+    cursor: pointer;
+}
+
+.insert-shapes-grid button:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.insert-shapes-grid button span {
+    font-size: 25px;
+    line-height: 1;
+}
+
+.insert-shapes-grid button small {
+    font-size: 10px;
+    text-align: center;
+}
+
+/* Illustration editor node */
+.lesson-illustration-node {
+    display: block;
+    max-width: 100%;
+    margin: 16px 0;
+    padding: 8px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+}
+
+.lesson-illustration-node.is-selected {
+    border-color: #93c5fd;
+    background: #f8fbff;
+}
+
+.illustration-canvas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    overflow: visible;
+}
+
+.illustration-canvas svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.illustration-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 9px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.illustration-controls label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.illustration-controls input[type="number"] {
+    width: 68px;
+}
+
+.illustration-controls input[type="color"] {
+    width: 34px;
+    height: 28px;
+    padding: 2px;
+}
+
+.illustration-controls button {
+    padding: 6px 10px;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    background: #fff;
+    color: #b91c1c;
+    cursor: pointer;
+}
+
+/* Professional contextual illustration editor */
+.lesson-illustration-node {
+    position: relative;
+    display: block;
+    max-width: 100%;
+    margin: 34px 0 20px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 2px;
+}
+
+.lesson-illustration-node.is-selected {
+    border: 1px solid #3985e8;
+}
+
+.illustration-canvas {
+    position: relative;
+    display: block;
+    max-width: 100%;
+    touch-action: none;
+}
+
+.illustration-canvas svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.illustration-floating-toolbar {
+    position: absolute;
+    z-index: 100;
+    left: 0;
+    bottom: calc(100% + 9px);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 6px 9px;
+    border: 1px solid #d7dce5;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 4px 16px #17203320;
+    white-space: nowrap;
+}
+
+.illustration-toolbar-title {
+    padding-right: 8px;
+    border-right: 1px solid #e5e7eb;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.illustration-floating-toolbar label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #475569;
+    font-size: 11px;
+}
+
+.illustration-floating-toolbar input[type="color"] {
+    width: 27px;
+    height: 27px;
+    padding: 2px;
+    border: 1px solid #d7dce5;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.illustration-floating-toolbar select {
+    height: 28px;
+    padding: 0 5px;
+    border: 1px solid #d7dce5;
+    border-radius: 5px;
+    background: #fff;
+    color: #334155;
+    font-size: 11px;
+}
+
+.illustration-floating-toolbar button {
+    display: grid;
+    width: 29px;
+    height: 29px;
+    place-items: center;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    background: #fff;
+    color: #475569;
+    cursor: pointer;
+}
+
+.illustration-floating-toolbar button:hover {
+    background: #f1f5f9;
+}
+
+.illustration-floating-toolbar .illustration-tool-delete {
+    color: #dc2626;
+}
+
+.illustration-resize-handle {
+    position: absolute;
+    z-index: 5;
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 1px solid #fff;
+    border-radius: 2px;
+    background: #2878dc;
+    box-shadow: 0 0 0 1px #2878dc;
+    touch-action: none;
+}
+
+.illustration-resize-handle.handle-nw { top: -5px; left: -5px; cursor: nwse-resize; }
+.illustration-resize-handle.handle-n { top: -5px; left: calc(50% - 4px); cursor: ns-resize; }
+.illustration-resize-handle.handle-ne { top: -5px; right: -5px; cursor: nesw-resize; }
+.illustration-resize-handle.handle-e { top: calc(50% - 4px); right: -5px; cursor: ew-resize; }
+.illustration-resize-handle.handle-se { right: -5px; bottom: -5px; cursor: nwse-resize; }
+.illustration-resize-handle.handle-s { bottom: -5px; left: calc(50% - 4px); cursor: ns-resize; }
+.illustration-resize-handle.handle-sw { bottom: -5px; left: -5px; cursor: nesw-resize; }
+.illustration-resize-handle.handle-w { top: calc(50% - 4px); left: -5px; cursor: ew-resize; }
+.lesson-illustration-node .illustration-canvas {
+    position: relative;
+    touch-action: none;
+}
+.lesson-illustration-node .illustration-canvas svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.lesson-illustration-node.is-selected {
+    outline: 2px solid #777;
+    outline-offset: 3px;
+}
+.illustration-floating-toolbar {
+    z-index: 100;
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #0002;
+}
+.illustration-resize-handle {
+    position: absolute;
+    z-index: 20;
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    background: white;
+    border: 1px solid #111;
+    border-radius: 50%;
+    touch-action: none;
+}
+.lesson-illustration-node {
+    position: relative;
+}
+.lesson-illustration-node .illustration-canvas {
+    position: relative;
+    overflow: visible;
+}
+.illustration-resize-handle {
+    position: absolute;
+    z-index: 30;
+    display: block;
+    width: 10px;
+    height: 10px;
+    min-width: 10px;
+    min-height: 10px;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #000;
+    border-radius: 50%;
+    touch-action: none;
+}
+.illustration-resize-handle.handle-nw { top: -5px; left: -5px; cursor: nwse-resize; }
+.illustration-resize-handle.handle-n { top: -5px; left: calc(50% - 5px); cursor: ns-resize; }
+.illustration-resize-handle.handle-ne { top: -5px; right: -5px; cursor: nesw-resize; }
+.illustration-resize-handle.handle-e { top: calc(50% - 5px); right: -5px; cursor: ew-resize; }
+.illustration-resize-handle.handle-se { bottom: -5px; right: -5px; cursor: nwse-resize; }
+.illustration-resize-handle.handle-s { bottom: -5px; left: calc(50% - 5px); cursor: ns-resize; }
+.illustration-resize-handle.handle-sw { bottom: -5px; left: -5px; cursor: nesw-resize; }
+.illustration-resize-handle.handle-w { top: calc(50% - 5px); left: -5px; cursor: ew-resize; }
+.lesson-illustration-node {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.lesson-illustration-node.is-selected {
+    outline: 1px solid #777 !important;
+    outline-offset: 3px;
+}
+.illustration-canvas {
+    position: relative !important;
+    overflow: visible !important;
+}
+.illustration-resize-handle {
+    position: absolute !important;
+    z-index: 100 !important;
+    width: 10px !important;
+    height: 10px !important;
+    min-width: 10px !important;
+    min-height: 10px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: translate(0, 0);
+    background: #fff !important;
+    border: 1px solid #000 !important;
+    border-radius: 50% !important;
+    touch-action: none !important;
+}
+.illustration-resize-handle.handle-nw { top: -5px !important; left: -5px !important; }
+.illustration-resize-handle.handle-n { top: -5px !important; left: calc(50% - 5px) !important; }
+.illustration-resize-handle.handle-ne { top: -5px !important; right: -5px !important; }
+.illustration-resize-handle.handle-e { top: calc(50% - 5px) !important; right: -5px !important; }
+.illustration-resize-handle.handle-se { bottom: -5px !important; right: -5px !important; }
+.illustration-resize-handle.handle-s { bottom: -5px !important; left: calc(50% - 5px) !important; }
+.illustration-resize-handle.handle-sw { bottom: -5px !important; left: -5px !important; }
+.illustration-resize-handle.handle-w { top: calc(50% - 5px) !important; left: -5px !important; }
+
+/* Excalidraw illustration editor */
+.illustration-editor-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 200000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(15, 23, 42, 0.68);
+}
+
+.illustration-editor-modal {
+    display: flex;
+    flex-direction: column;
+    width: min(1500px, 98vw);
+    height: min(900px, 94vh);
+    min-height: 400px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #dce1e8;
+    border-radius: 12px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+}
+
+.illustration-editor-header,
+.illustration-editor-footer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 18px;
+    background: #fff;
+}
+
+.illustration-editor-header {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.illustration-editor-header h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.illustration-editor-header p {
+    margin: 3px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.illustration-editor-header > button {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 7px;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.illustration-editor-canvas {
+    position: relative;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.illustration-editor-canvas > div {
+    width: 100%;
+    height: 100%;
+}
+
+.illustration-editor-footer {
+    justify-content: flex-end;
+    border-top: 1px solid #e5e7eb;
+}
+
+.illustration-editor-footer button {
+    min-height: 36px;
+    padding: 0 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: #fff;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.illustration-editor-footer button:last-child {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #fff;
+}
+
+.illustration-editor-footer button:disabled {
+    opacity: 0.55;
+    cursor: wait;
+}
+
+.illustration-editor-error {
+    margin: 0 auto 0 0;
+    color: #dc2626;
+    font-size: 12px;
+}
+
+.illustration-node-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 7px;
+    opacity: 0;
+    transition: opacity 120ms ease;
+}
+
+.lesson-illustration-node:hover .illustration-node-toolbar,
+.lesson-illustration-node:focus-within .illustration-node-toolbar,
+.lesson-illustration-node.ProseMirror-selectednode .illustration-node-toolbar {
+    opacity: 1;
+}
+
+.illustration-node-toolbar button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 9px;
+    border: 1px solid #dbe1e9;
+    border-radius: 6px;
+    background: #fff;
+    color: #334155;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.illustration-node-toolbar button:hover {
+    background: #f1f5f9;
+}
+
+.illustration-node-toolbar button:last-child {
+    color: #dc2626;
+}
+
+.illustration-node-preview {
+    display: block;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.illustration-legacy-placeholder {
+    display: grid;
+    min-height: 100px;
+    place-items: center;
+    border: 1px dashed #cbd5e1;
+    border-radius: 6px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .illustration-editor-backdrop {
+        padding: 0;
+    }
+
+    .illustration-editor-modal {
+        width: 100%;
+        height: 100%;
+        max-height: 100%;
+        border-radius: 0;
+    }
+}
+
+/* Freely positioned lesson illustrations */
+.editor-document .tiptap {
+    position: relative;
+    overflow: visible;
+    min-height: 65vh;
+}
+
+.lesson-illustration-node {
+    position: absolute !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    touch-action: none;
+}
+
+.lesson-illustration-node.ProseMirror-selectednode {
+    outline: 1px solid #2563eb;
+    outline-offset: 2px;
+}
+
+.lesson-illustration-node .illustration-node-toolbar {
+    position: absolute;
+    left: 0;
+    top: -34px;
+    z-index: 20;
+    opacity: 0;
+}
+
+.lesson-illustration-node:hover .illustration-node-toolbar,
+.lesson-illustration-node.ProseMirror-selectednode .illustration-node-toolbar,
+.lesson-illustration-node:focus-within .illustration-node-toolbar {
+    opacity: 1;
+}
+
+.illustration-node-preview {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.illustration-free-resize {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    background: #2563eb;
+    z-index: 30;
+    touch-action: none;
+}
+
+.illustration-free-resize.handle-nw {
+    left: -6px;
+    top: -6px;
+    cursor: nwse-resize;
+}
+
+.illustration-free-resize.handle-ne {
+    right: -6px;
+    top: -6px;
+    cursor: nesw-resize;
+}
+
+.illustration-free-resize.handle-sw {
+    left: -6px;
+    bottom: -6px;
+    cursor: nesw-resize;
+}
+
+.illustration-free-resize.handle-se {
+    right: -6px;
+    bottom: -6px;
+    cursor: nwse-resize;
+}
+
+/* Integrated illustration editing sidebar */
+.editor-workspace-layout {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.editor-workspace-layout > .editor-workspace {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+}
+
+.illustration-sidebar-panel {
+    display: flex;
+    flex: 0 0 420px;
+    flex-direction: column;
+    width: 420px;
+    min-width: 320px;
+    min-height: 0;
+    overflow: hidden;
+    background: #fff;
+    border-left: 1px solid #dbe1e9;
+}
+
+.illustration-sidebar-panel .illustration-editor-header,
+.illustration-sidebar-panel .illustration-editor-footer {
+    flex: 0 0 auto;
+}
+
+.illustration-sidebar-panel .illustration-editor-canvas {
+    flex: 1 1 auto;
+    min-height: 300px;
+}
+
+.illustration-sidebar-panel .illustration-editor-canvas > div {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 1000px) {
+    .illustration-sidebar-panel {
+        flex-basis: 340px;
+        width: 340px;
+        min-width: 280px;
+    }
+}
+
+/* Illustration workspace: main drawing canvas + properties sidebar */
+.editor-workspace-layout {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.illustration-workspace {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    background: #f3f5f9;
+}
+
+.illustration-editor-header {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 62px;
+    padding: 10px 20px;
+    background: #fff;
+    border-bottom: 1px solid #dbe1e9;
+}
+
+.illustration-editor-header h2 {
+    margin: 0;
+    color: #202938;
+    font-size: 16px;
+    font-weight: 650;
+}
+
+.illustration-editor-header p {
+    margin: 4px 0 0;
+    color: #778195;
+    font-size: 12px;
+}
+
+.illustration-workspace-body {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.illustration-editor-canvas {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    background: #f3f5f9;
+}
+
+.illustration-editor-canvas > div,
+.illustration-editor-canvas .excalidraw,
+.illustration-editor-canvas .excalidraw-container {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0;
+    min-height: 0;
+}
+
+.illustration-properties-sidebar {
+    display: flex;
+    flex: 0 0 280px;
+    flex-direction: column;
+    gap: 20px;
+    width: 280px;
+    min-width: 240px;
+    padding: 22px 18px;
+    overflow-y: auto;
+    background: #fff;
+    border-left: 1px solid #dbe1e9;
+}
+
+.illustration-properties-sidebar h3 {
+    margin: 0;
+    color: #202938;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.illustration-property {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #394456;
+    font-size: 13px;
+}
+
+.illustration-property input[type="color"] {
+    width: 42px;
+    height: 30px;
+    padding: 2px;
+    border: 1px solid #dbe1e9;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.illustration-property-range {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.illustration-property-range > span {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.illustration-property-range strong {
+    color: #202938;
+    font-weight: 600;
+}
+
+.illustration-property-range input {
+    width: 100%;
+    accent-color: #2563eb;
+}
+
+.illustration-properties-hint {
+    margin: 0;
+    color: #778195;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.illustration-editor-footer {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    min-height: 58px;
+    padding: 9px 18px;
+    background: #fff;
+    border-top: 1px solid #dbe1e9;
+}
+
+.illustration-editor-footer > button {
+    min-height: 36px;
+    padding: 0 18px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    background: #2563eb;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.illustration-editor-footer > button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.illustration-editor-error {
+    margin: 0 auto 0 0;
+    color: #dc2626;
+    font-size: 12px;
+}
+
+@media (max-width: 800px) {
+    .illustration-properties-sidebar {
+        flex-basis: 220px;
+        width: 220px;
+        min-width: 200px;
+        padding: 16px 12px;
+    }
+}
+
+@media (max-width: 560px) {
+    .illustration-workspace-body {
+        flex-direction: column;
+    }
+
+    .illustration-editor-canvas {
+        flex: 1 1 0;
+    }
+
+    .illustration-properties-sidebar {
+        flex: 0 0 auto;
+        width: 100%;
+        min-width: 0;
+        max-height: 170px;
+        padding: 12px 16px;
+        border-top: 1px solid #dbe1e9;
+        border-left: 0;
+    }
+}
+
+/* Inline Excalidraw illustration blocks */
+.editor-document .tiptap .lesson-illustration-node.lesson-illustration-inline {
+    position: relative !important;
+    inset: auto !important;
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 24px 0 !important;
+    padding: 10px !important;
+    border: 1px solid #dbe1e9 !important;
+    border-radius: 8px;
+    background: #fff !important;
+    box-sizing: border-box;
+    touch-action: auto !important;
+}
+
+.lesson-illustration-inline .illustration-node-toolbar {
+    position: relative !important;
+    inset: auto !important;
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    margin: 0 0 8px !important;
+    opacity: 1 !important;
+}
+
+.lesson-illustration-inline .illustration-node-title {
+    margin-right: auto;
+}
+
+.lesson-illustration-inline .illustration-inline-canvas {
+    position: relative !important;
+    width: 100% !important;
+    min-height: 220px;
+    max-width: 100%;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.lesson-illustration-inline .illustration-inline-canvas > div,
+.lesson-illustration-inline .illustration-inline-canvas .excalidraw,
+.lesson-illustration-inline .illustration-inline-canvas .excalidraw-container {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: inherit;
+}
+
+/* Inline illustration tools sidebar */
+.illustration-tools-sidebar {
+    flex: 0 0 270px;
+    width: 270px;
+    min-width: 270px;
+    padding: 20px 16px;
+    overflow-y: auto;
+    background: #ffffff;
+    border-left: 1px solid #dfe4ec;
+    box-sizing: border-box;
+}
+
+.illustration-tools-sidebar h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 650;
+    color: #202938;
+}
+
+.illustration-sidebar-description {
+    margin: 0 0 24px;
+    color: #778195;
+    font-size: 12px;
+}
+
+.illustration-sidebar-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #394457;
+    font-size: 13px;
+}
+
+.illustration-sidebar-label strong {
+    color: #202938;
+}
+
+.illustration-sidebar-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.illustration-tools-sidebar button {
+    min-height: 36px;
+    padding: 8px 10px;
+    border: 1px solid #dce2eb;
+    border-radius: 6px;
+    background: #fff;
+    color: #303b4d;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.illustration-sidebar-actions button {
+    flex: 1;
+}
+
+.illustration-tools-sidebar button:hover {
+    background: #f3f6fa;
+}
+
+.illustration-tools-sidebar .illustration-sidebar-primary,
+.illustration-tools-sidebar .illustration-sidebar-button,
+.illustration-tools-sidebar .illustration-sidebar-danger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.illustration-tools-sidebar .illustration-sidebar-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #fff;
+}
+
+.illustration-tools-sidebar .illustration-sidebar-primary:hover {
+    background: #1d4ed8;
+}
+
+.illustration-tools-sidebar .illustration-sidebar-danger {
+    color: #c03939;
+}
+
+@media (max-width: 900px) {
+    .illustration-tools-sidebar {
+        flex-basis: 220px;
+        width: 220px;
+        min-width: 220px;
+    }
+}
+
+/* Three-column illustration editing layout */
+.editor-workspace-layout.has-active-illustration {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+}
+
+.editor-workspace-layout.has-active-illustration > .illustration-tools-sidebar {
+    order: 0;
+    flex: 0 0 220px;
+    width: 220px;
+    min-width: 220px;
+    border-left: 0;
+    border-right: 1px solid #dfe4ec;
+}
+
+.editor-workspace-layout.has-active-illustration > .editor-workspace {
+    order: 1;
+    flex: 1 1 0;
+    width: auto;
+    min-width: 280px;
+}
+
+.editor-workspace-layout.has-active-illustration > .illustration-drawing-workspace {
+    order: 2;
+    display: flex;
+    flex: 0 1 40%;
+    width: 40%;
+    min-width: 360px;
+    min-height: 0;
+    overflow: hidden;
+    border-left: 1px solid #dfe4ec;
+    background: #f3f5f9;
+}
+
+.illustration-drawing-canvas {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.illustration-drawing-canvas > div,
+.illustration-drawing-canvas .excalidraw,
+.illustration-drawing-canvas .excalidraw-container {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+}
+
+/* Drawing controls are provided by the left illustration toolbar */
+.illustration-drawing-canvas .App-top-bar,
+.illustration-drawing-canvas .App-bottom-bar,
+.illustration-drawing-canvas .App-menu,
+.illustration-drawing-canvas .layer-ui__wrapper__top-right,
+.illustration-drawing-canvas .layer-ui__wrapper__footer {
+    display: none !important;
+}
+
+.editor-document .lesson-illustration-placeholder {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100% !important;
+    margin: 24px 0 !important;
+    overflow: visible;
+    border: 1px dashed #9aa8ba !important;
+    border-radius: 8px;
+    background: #f8fafc !important;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.lesson-illustration-placeholder img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.illustration-placeholder-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    color: #394456;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.illustration-placeholder-content small {
+    color: #778195;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+@media (max-width: 1100px) {
+    .editor-workspace-layout.has-active-illustration > .illustration-tools-sidebar {
+        flex-basis: 180px;
+        width: 180px;
+        min-width: 180px;
+        padding: 14px 10px;
+    }
+
+    .editor-workspace-layout.has-active-illustration > .illustration-drawing-workspace {
+        flex-basis: 36%;
+        width: 36%;
+        min-width: 300px;
+    }
+}
+
+/* Direct resize handles for illustrations inside lesson content */
+.editor-document .lesson-illustration-placeholder {
+    position: relative !important;
+    flex: 0 0 auto;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.illustration-content-resize {
+    position: absolute;
+    z-index: 40;
+    display: none;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    background: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+    touch-action: none;
+}
+
+.editor-document .lesson-illustration-placeholder.ProseMirror-selectednode .illustration-content-resize,
+.editor-document .lesson-illustration-placeholder:hover .illustration-content-resize {
+    display: block;
+}
+
+.illustration-content-resize-right {
+    top: 50%;
+    right: -5px;
+    width: 10px;
+    height: 28px;
+    cursor: ew-resize;
+    transform: translateY(-50%);
+}
+
+.illustration-content-resize-bottom {
+    bottom: -5px;
+    left: 50%;
+    width: 28px;
+    height: 10px;
+    cursor: ns-resize;
+    transform: translateX(-50%);
+}
+
+.illustration-content-resize-corner {
+    right: -6px;
+    bottom: -6px;
+    width: 12px;
+    height: 12px;
+    cursor: nwse-resize;
+}
+
+.editor-ribbon {
+    position: relative;
+    z-index: 200;
+    flex: 0 0 auto;
+}
+
+.editor-workspace-layout {
+    position: relative;
+    z-index: 1;
+    isolation: isolate;
+}
+
+.editor-workspace-layout.has-active-illustration > .illustration-tools-sidebar,
+.editor-workspace-layout.has-active-illustration > .editor-workspace,
+.editor-workspace-layout.has-active-illustration > .illustration-drawing-workspace {
+    position: relative;
+    z-index: 1;
+}
+
+/* Inline Excalidraw canvas inside lesson content */
+.editor-workspace-layout.has-active-illustration > .editor-workspace {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 280px;
+}
+
+.editor-document .lesson-illustration-placeholder {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 220px;
+    height: auto !important;
+    margin: 24px 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px solid #d7dee8 !important;
+    border-radius: 8px;
+    background: #fff !important;
+    cursor: default;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    display: block !important;
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+    background: #fff;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 220px;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+.lesson-illustration-placeholder .App-top-bar,
+.lesson-illustration-placeholder .App-bottom-bar,
+.lesson-illustration-placeholder .App-menu,
+.lesson-illustration-placeholder .App-menu__left,
+.lesson-illustration-placeholder .App-menu__right,
+.lesson-illustration-placeholder .layer-ui__wrapper__top-left,
+.lesson-illustration-placeholder .layer-ui__wrapper__top-right,
+.lesson-illustration-placeholder .layer-ui__wrapper__footer {
+    display: none !important;
+}
+
+.lesson-illustration-placeholder .illustration-content-resize {
+    display: none !important;
+}
+
+.lesson-illustration-placeholder > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.lesson-illustration-placeholder .illustration-placeholder-content {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.editor-ribbon {
+    position: relative;
+    z-index: 200;
+}
+
+.editor-workspace-layout {
+    position: relative;
+    z-index: 1;
+    isolation: isolate;
+}
+
+/* Illustration drawing surfaces stay in normal document flow. */
+.editor-document .lesson-illustration-placeholder {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box;
+    border: 1px solid #d7dee8 !important;
+    border-radius: 8px;
+    background: #fff !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    display: block !important;
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+.lesson-illustration-placeholder > img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    object-fit: contain;
+}
+
+/* Responsive illustration drawing surface. */
+.editor-document .lesson-illustration-placeholder {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box;
+    border: 1px solid #d7dee8 !important;
+    border-radius: 8px;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+/* Keep legacy illustration width attributes while allowing natural height. */
+.editor-document .lesson-illustration-placeholder {
+    width: var(--illustration-width) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    width: 100%;
+    min-width: 0;
+    min-height: 0 !important;
+    overflow: visible;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    min-height: 0 !important;
+}
+
+/* Drag handles for admin-controlled illustration border */
+.editor-document .lesson-illustration-placeholder.ProseMirror-selectednode .illustration-content-resize {
+    display: block !important;
+}
+
+.editor-document .lesson-illustration-placeholder .illustration-content-resize {
+    position: absolute;
+    z-index: 100;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    background: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+    touch-action: none;
+}
+
+.editor-document .lesson-illustration-placeholder .illustration-content-resize-right {
+    top: 50%;
+    right: -6px;
+    width: 12px;
+    height: 32px;
+    cursor: ew-resize;
+    transform: translateY(-50%);
+}
+
+.editor-document .lesson-illustration-placeholder .illustration-content-resize-bottom {
+    bottom: -6px;
+    left: 50%;
+    width: 32px;
+    height: 12px;
+    cursor: ns-resize;
+    transform: translateX(-50%);
+}
+
+.editor-document .lesson-illustration-placeholder .illustration-content-resize-corner {
+    right: -7px;
+    bottom: -7px;
+    width: 14px;
+    height: 14px;
+    cursor: nwse-resize;
+}
+
+/* Keep illustrations in normal document flow without clipping the canvas. */
+.editor-document .lesson-illustration-placeholder {
+    width: var(--illustration-width, 100%) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace,
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    display: block !important;
+    height: auto;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+}
+
+/* Borderless inline lesson illustrations */
+.editor-document .lesson-illustration-placeholder {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 16px 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    display: block !important;
+    position: relative;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    overscroll-behavior-x: contain;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    display: block !important;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    min-width: 100% !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    overflow: visible !important;
+}
+
+.lesson-illustration-placeholder > img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    border: 0 !important;
+    background: transparent !important;
+    object-fit: contain;
+}
+
+.lesson-illustration-placeholder .illustration-content-resize {
+    display: none !important;
+}
+
+/* Illustrations behave as normal borderless document content */
+.editor-document .lesson-illustration-node {
+    position: relative !important;
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 16px 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    touch-action: auto !important;
+}
+
+.editor-document .lesson-illustration-node.ProseMirror-selectednode {
+    outline: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.editor-document .lesson-video-block {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.lesson-video-source-label {
+    display: grid;
+    gap: 5px;
+    margin-bottom: 8px;
+    color: #566174;
+    font-size: 13px;
+}
+
+.lesson-video-source-label input {
+    width: 100%;
+    min-height: 36px;
+    padding: 6px 9px;
+    border: 1px solid #cbd2dc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+
+/* Tight, content-sized illustration previews */
+.editor-document .illustration-scene-placeholder {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: initial !important;
+    justify-content: initial !important;
+    overflow: visible !important;
+}
+
+.editor-document .illustration-scene-placeholder svg {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+}
+
+/* Keep illustration editing height stable while allowing horizontal overflow. */
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    flex: none !important;
+    aspect-ratio: auto !important;
+}
+
+/* Content-sized Excalidraw editing canvas. */
+.lesson-illustration-placeholder .illustration-drawing-workspace {
+    height: auto !important;
+    min-height: 360px !important;
+    max-height: none !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas {
+    height: auto;
+    min-height: 360px !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    flex: none !important;
+}
+
+.lesson-illustration-placeholder .illustration-drawing-canvas > div,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw,
+.lesson-illustration-placeholder .illustration-drawing-canvas .excalidraw-container {
+    height: 100% !important;
+    min-height: 0 !important;
+}
+
+.editor-document .lesson-illustration-node {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+
+/* Blocks ribbon: compact groups without horizontal scrolling */
+.editor-ribbon.blocks-ribbon {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 10px 8px 7px;
+    overflow-x: hidden;
+}
+
+.blocks-ribbon > .ribbon-group {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: auto;
+    padding: 0 9px;
+    gap: 4px;
+}
+
+.blocks-ribbon .ribbon-tools {
+    flex: 1;
+    min-height: 42px;
+    width: auto;
+    gap: 2px;
+}
+
+.blocks-ribbon .ribbon-group-title {
+    white-space: nowrap;
+}
+
+.blocks-ribbon .insert-ribbon-button {
+    padding-left: 5px;
+    padding-right: 5px;
 }

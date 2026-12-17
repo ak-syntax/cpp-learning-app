@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { EditorContent, useEditor } from "@tiptap/react";
+import { NodeSelection } from "@tiptap/pm/state";
 import {
     File,
     Save,
@@ -8,9 +9,12 @@ import {
     ArrowLeft,
     Check,
     LoaderCircle,
-    ChevronDown
+    ChevronDown,
+    Copy,
+    Trash2
 } from "lucide-react";
 import { editorExtensions } from "./extensions";
+import TableContextMenu from "./TableContextMenu";
 import EditorRibbon from "./EditorRibbon";
 import type { Lesson } from "./types";
 import "./editor.css";
@@ -21,8 +25,7 @@ type Props = {
     onSaved: (lesson: Lesson) => void;
 };
 
-type ActiveTab = "home" | "insert";
-
+type ActiveTab = "home" | "insert" | "blocks";
 function getEditorContent(content: Lesson["content"]) {
     const nodes = content?.content as any[];
 
@@ -47,16 +50,69 @@ function LessonContentEditor({ lesson, onBack, onSaved }: Props) {
     const [status, setStatus] = useState("All changes saved");
     const [title, setTitle] = useState(lesson.title);
     const [fileMenuOpen, setFileMenuOpen] = useState(false);
+    const [selectedIllustration, setSelectedIllustration] = useState<number | null>(null);
 
     const editor = useEditor({
         extensions: editorExtensions,
         content: getEditorContent(lesson.content),
         immediatelyRender: false,
-        onUpdate: () => {
+onUpdate: () => {
             setDirty(true);
             setStatus("Unsaved changes");
         }
     });
+
+    useEffect(() => {
+        if (!editor) return;
+
+        const handleFocus = (event: Event) => {
+            const pos = (event as CustomEvent<{ pos: number }>).detail?.pos;
+            if (typeof pos !== "number") return;
+            const node = editor.state.doc.nodeAt(pos);
+            if (node?.type.name === "illustration") setSelectedIllustration(pos);
+        };
+
+        const handleSelectionUpdate = () => {
+            const selection = editor.state.selection;
+            const node = selection instanceof NodeSelection ? selection.node : null;
+            if (node?.type.name === "illustration") {
+                setSelectedIllustration(selection.from);
+            } else {
+                setSelectedIllustration(null);
+            }
+        };
+
+        window.addEventListener("lesson-illustration-focus", handleFocus);
+        editor.on("selectionUpdate", handleSelectionUpdate);
+
+        return () => {
+            window.removeEventListener("lesson-illustration-focus", handleFocus);
+            editor.off("selectionUpdate", handleSelectionUpdate);
+        };
+    }, [editor]);
+
+    const selectedNode = selectedIllustration !== null
+        ? editor?.state.doc.nodeAt(selectedIllustration)
+        : null;
+
+
+    function duplicateSelectedIllustration() {
+        if (!editor || selectedIllustration === null || !selectedNode) return;
+        editor.chain().focus().insertContentAt(
+            selectedIllustration + selectedNode.nodeSize,
+            { type: "illustration", attrs: { ...selectedNode.attrs } }
+        ).run();
+    }
+
+    function deleteSelectedIllustration() {
+        if (!editor || selectedIllustration === null || !selectedNode) return;
+        editor.chain().focus().deleteRange({
+            from: selectedIllustration,
+            to: selectedIllustration + selectedNode.nodeSize
+        }).run();
+        setSelectedIllustration(null);
+    }
+
 
     async function handleSave() {
         if (!editor || saving) return;
@@ -230,7 +286,13 @@ function LessonContentEditor({ lesson, onBack, onSaved }: Props) {
                     >
                         Insert
                     </button>
-                </nav>
+                    <button
+                        type="button"
+                        className={`menu-tab${activeTab === "blocks" ? " active" : ""}`}
+                        onClick={() => setActiveTab("blocks")}
+                    >
+                        Blocks
+                    </button></nav>
 
                 <input
                     className="editor-document-title"
@@ -254,11 +316,55 @@ function LessonContentEditor({ lesson, onBack, onSaved }: Props) {
                 />
             )}
 
-            <main className="editor-workspace">
-                <div className="editor-document">
+            <main className={`editor-workspace-layout${selectedNode?.type.name === "illustration" ? " has-active-illustration" : ""}`}>
+    {editor && selectedNode?.type.name === "illustration" && (
+        <aside className="illustration-tools-sidebar">
+            <h3>Illustration tools</h3>
+            <p className="illustration-sidebar-description">Select a drawing tool</p>
+
+            <div className="illustration-tool-grid">
+                {([
+                    ["selection", "Select"],
+                    ["rectangle", "Rectangle"],
+                    ["diamond", "Diamond"],
+                    ["ellipse", "Ellipse"],
+                    ["arrow", "Arrow"],
+                    ["line", "Line"],
+                    ["freedraw", "Draw"],
+                    ["text", "Text"],
+                    ["eraser", "Eraser"],
+                    ["hand", "Hand"]
+                ] as const).map(([tool, label]) => (
+                    <button
+                        key={tool}
+                        type="button"
+                        onClick={() => window.dispatchEvent(
+                            new CustomEvent("lesson-illustration-tool", { detail: tool })
+                        )}
+                    >
+                        {label}
+                    </button>
+                ))}
+            </div>
+            <button type="button" className="illustration-sidebar-button" onClick={duplicateSelectedIllustration}>
+                <Copy size={15} /> Duplicate
+            </button>
+            <button type="button" className="illustration-sidebar-danger" onClick={deleteSelectedIllustration}>
+                <Trash2 size={15} /> Delete illustration
+            </button>
+        </aside>
+    )}
+
+    <div className="editor-workspace">
+        <div className="editor-document">
+            {editor && (
+                <TableContextMenu editor={editor}>
                     <EditorContent editor={editor} />
-                </div>
-            </main>
+                </TableContextMenu>
+            )}
+        </div>
+    </div>
+</main>
 
             <footer className="editor-statusbar">
                 <div className="editor-status-left">
@@ -297,3 +403,24 @@ function LessonContentEditor({ lesson, onBack, onSaved }: Props) {
 }
 
 export default LessonContentEditor;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

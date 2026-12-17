@@ -17,6 +17,9 @@ import { Table } from "@tiptap/extension-table";
 import TableRow from "@tiptap/extension-table-row";
 import TableHeader from "@tiptap/extension-table-header";
 import TableCell from "@tiptap/extension-table-cell";
+import { IndependentTableResize } from "./tableResize";
+import { Illustration } from "./Illustration";
+import { VideoBlock } from "./VideoBlock";
 
 export const editorExtensions = [
     RibbonFormatting,
@@ -45,10 +48,34 @@ export const editorExtensions = [
         inline: false,
         allowBase64: false
     }),
-    Table.configure({
-        resizable: true
+    Table.extend({
+        addAttributes() {
+            return {
+                ...this.parent?.(),
+                style: {
+                    default: null,
+                    parseHTML: element => element.getAttribute("style"),
+                    renderHTML: attributes => attributes.style
+                        ? { style: attributes.style }
+                        : {}
+                }
+            };
+        }
+    }).configure({
+        resizable: false
     }),
+    IndependentTableResize,
+    Illustration,
+    VideoBlock,
     TableRow,
     TableHeader,
     TableCell
 ];
+
+
+
+
+
+
+
+

@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
+import { API_BASE_URL } from "./api";
 
 type Lesson = {
     id: number;
@@ -26,7 +27,7 @@ function LessonList({ chapterId, onSelectLesson }: LessonListProps) {
 
             try {
                 const response = await fetch(
-                    `http://localhost:3000/api/lessons/chapter/${chapterId}`
+                    `${API_BASE_URL}/api/lessons/chapter/${chapterId}`
                 );
 
                 if (!response.ok) {
@@ -94,3 +95,4 @@ function LessonList({ chapterId, onSelectLesson }: LessonListProps) {
 }
 
 export default LessonList;
+

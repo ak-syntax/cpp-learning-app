@@ -19,7 +19,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "40px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -52,7 +52,7 @@
                   {
                     "type": "textStyle",
                     "attrs": {
-                      "fontSize": "24px",
+                      "fontSize": "14px",
                       "color": null,
                       "fontFamily": "'Courier New'"
                     }
@@ -93,7 +93,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "38px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -120,7 +120,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "24px",
+                  "fontSize": "14px",
                   "color": null,
                   "fontFamily": "'Courier New'"
                 }
@@ -147,7 +147,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "24px",
+                  "fontSize": "14px",
                   "color": null,
                   "fontFamily": "'Courier New'"
                 }
@@ -166,7 +166,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -183,7 +183,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -201,7 +201,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -218,7 +218,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -236,7 +236,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -253,7 +253,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -271,7 +271,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -288,7 +288,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -306,7 +306,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -323,7 +323,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -341,7 +341,7 @@
           {
             "type": "listItem",
             "attrs": {
-              "indent": 8
+              "indent": 0
             },
             "content": [
               {
@@ -358,7 +358,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -389,7 +389,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "36px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -429,7 +429,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -455,7 +455,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -490,7 +490,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -521,7 +521,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "38px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -558,7 +558,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -594,7 +594,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -630,7 +630,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -656,7 +656,7 @@
                       {
                         "type": "textStyle",
                         "attrs": {
-                          "fontSize": "24px",
+                          "fontSize": "14px",
                           "color": null,
                           "fontFamily": "'Courier New'"
                         }
@@ -687,7 +687,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "38px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -714,7 +714,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "24px",
+                  "fontSize": "14px",
                   "color": null,
                   "fontFamily": "'Courier New'"
                 }
@@ -747,7 +747,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "24px",
+                  "fontSize": "14px",
                   "color": null,
                   "fontFamily": "'Courier New'"
                 }
@@ -777,7 +777,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "36px",
+                  "fontSize": "14px",
                   "color": "rgb(0, 64, 255)",
                   "fontFamily": "'Courier New'"
                 }
@@ -807,7 +807,7 @@
               {
                 "type": "textStyle",
                 "attrs": {
-                  "fontSize": "40px",
+                  "fontSize": "14px",
                   "color": null,
                   "fontFamily": "Arial"
                 }
@@ -822,6 +822,9 @@
       },
       {
         "type": "table",
+        "attrs": {
+          "style": null
+        },
         "content": [
           {
             "type": "tableRow",
@@ -845,6 +848,16 @@
                     "content": [
                       {
                         "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "14px",
+                              "color": null,
+                              "fontFamily": null
+                            }
+                          }
+                        ],
                         "text": "r1c1"
                       }
                     ]
@@ -870,6 +883,16 @@
                     "content": [
                       {
                         "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "14px",
+                              "color": null,
+                              "fontFamily": null
+                            }
+                          }
+                        ],
                         "text": "r1c2"
                       }
                     ]
@@ -895,6 +918,16 @@
                     "content": [
                       {
                         "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "14px",
+                              "color": null,
+                              "fontFamily": null
+                            }
+                          }
+                        ],
                         "text": "r1c3"
                       }
                     ]
@@ -1040,5 +1073,5 @@
     ]
   },
   "created_at": "2026-12-02T09:47:18.912Z",
-  "updated_at": "2026-12-02T18:20:48.473Z"
+  "updated_at": "2026-12-03T09:05:17.450Z"
 }

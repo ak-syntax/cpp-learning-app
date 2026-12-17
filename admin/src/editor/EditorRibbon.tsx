@@ -1,9 +1,11 @@
 ﻿import type { Editor } from "@tiptap/core";
 import HomeRibbon from "./HomeRibbon";
+import InsertRibbon from "./InsertRibbon";
+import BlocksRibbon from "./BlocksRibbon";
 
 type Props = {
     editor: Editor;
-    activeTab: "home" | "insert";
+    activeTab: "home" | "insert" | "blocks";
 };
 
 function EditorRibbon({ editor, activeTab }: Props) {
@@ -11,7 +13,11 @@ function EditorRibbon({ editor, activeTab }: Props) {
         return <HomeRibbon editor={editor} />;
     }
 
-    return <div className="editor-ribbon" />;
+    if (activeTab === "blocks") {
+        return <BlocksRibbon editor={editor} />;
+    }
+
+    return <InsertRibbon editor={editor} />;
 }
 
 export default EditorRibbon;

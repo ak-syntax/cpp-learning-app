@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:06:12.062Z",
+  "updated_at": "2026-12-17T19:31:07.090Z",
   "lessons": [
     {
       "id": 1,
       "chapter_id": 1,
       "title": "my first lesson",
       "file": "my first lesson.json",
-      "fingerprint": "ee8464cb0c7666a72c734d4c18af9653c40214ed04900797d531b0301d237ab4"
+      "fingerprint": "669c0e91e5d4a5a6f6a0bccadebcdbce4789bd36060d24acb4b28f60c5d961a2"
     },
     {
       "id": 2,
       "chapter_id": 1,
       "title": "Structure of a C++ Program",
       "file": "Structure of a C++ Program.json",
-      "fingerprint": "371ede4125cf0cb727548a41b3d4bb2f8ec0db327dfc011247306e09d7fe9387"
+      "fingerprint": "24be70496c11b61e969a71d5dd180e3c604c6980c3a4e371fe46c530a7b77f8f"
+    },
+    {
+      "id": 3,
+      "chapter_id": 1,
+      "title": "leesson 3",
+      "file": "leesson 3.json",
+      "fingerprint": "bf9fe79d7a0ba5322a7bb7c986501286a9e0076abf6f57a0e0a0355e838a7a09"
     }
   ]
 }

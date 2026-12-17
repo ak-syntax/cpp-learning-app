@@ -1,7 +1,11 @@
+import { useEffect, useRef } from "react";
 
 import DOMPurify from "dompurify";
 import { generateHTML } from "@tiptap/core";
+import { exportToSvg } from "@excalidraw/excalidraw";
 import { lessonExtensions } from "./lessonExtensions";
+import { mountLessonVideos } from "./lessonVideoPlayer";
+
 import hljs from "highlight.js";
 import "highlight.js/styles/atom-one-dark.css";
 import { convertLatexToMarkup } from "mathlive/ssr";
@@ -24,11 +28,11 @@ function hasMeaningfulContent(element: HTMLElement): boolean {
         .replace(/\u00a0/g, " ")
         .trim();
 
-    const hasMediaOrBlock = Boolean(
-        element.querySelector(
-            "img, svg, video, audio, iframe, table, pre, canvas, [data-content-block], [data-code-mount], .cm-editor"
-        )
-    );
+    const meaningfulChildSelector =
+        "img, svg, video, audio, iframe, table, pre, canvas, [data-content-block], [data-code-mount], [data-illustration], .cm-editor";
+    const hasMediaOrBlock =
+        element.matches(meaningfulChildSelector) ||
+        Boolean(element.querySelector(meaningfulChildSelector));
 
     return Boolean(text || hasMediaOrBlock);
 }
@@ -736,6 +740,23 @@ function cleanLessonContent(html: string): string {
         }
     }
 
+    // Give every learner table its own horizontal scroll container.
+    content.querySelectorAll<HTMLTableElement>("table").forEach((table) => {
+        const existingWrapper = table.closest<HTMLElement>(
+            "[data-table-wrapper='true'], [data-comparison-wrapper='true'], [data-variable-trace-wrapper='true'], .tableWrapper, .lesson-table-scroll"
+        );
+
+        if (existingWrapper) {
+            existingWrapper.classList.add("lesson-table-scroll");
+            return;
+        }
+
+        const wrapper = document.createElement("div");
+        wrapper.className = "lesson-table-scroll";
+        table.parentNode?.insertBefore(wrapper, table);
+        wrapper.appendChild(table);
+    });
+
     return template.innerHTML;
 }
 
@@ -900,10 +921,18 @@ function getLessonHTML(content: Lesson["content"]): string {
         return legacyNodes.map(node => node.value).join("");
     }
 
-    return generateHTML(content as any, lessonExtensions);
+    const generatedHTML = content.content.map((node: any) => {
+return generateHTML(
+            { type: "doc", content: [node] } as any,
+            lessonExtensions
+        );
+    }).join("");
+
+    return generatedHTML;
 }
 
 function LessonView({ lesson }: LessonViewProps) {
+    const contentRef = useRef<HTMLDivElement>(null);
     const lessonHTML = getLessonHTML(lesson.content);
     const sanitizedContent = DOMPurify.sanitize(lessonHTML, {
         USE_PROFILES: { html: true },
@@ -916,16 +945,28 @@ function LessonView({ lesson }: LessonViewProps) {
             "data-code-and-output",
             "data-code-and-output-output",
             "data-code-and-output-content",
+            "data-video-block",
+            "data-video-id",
+            "data-video-src",
+            "data-illustration",
+            "data-scene",
+            "data-kind",
+            "data-width",
+            "data-width-ratio",
+            "data-height",
+            "data-x",
+            "data-y",
+            "data-fill",
+            "data-stroke",
+            "data-stroke-width",
         ],
     });
-
-    console.log("[LESSON RAW HTML BEFORE CLEANUP]", sanitizedContent);
 
    const safeContent = DOMPurify.sanitize(
     cleanLessonContent(sanitizedContent),
     {
         USE_PROFILES: { html: true },
-        ADD_TAGS: ["svg", "rect", "path"],
+        ADD_TAGS: ["svg", "rect", "circle", "ellipse", "polygon", "line", "path"],
         ADD_ATTR: [
             "width",
             "height",
@@ -939,10 +980,109 @@ function LessonView({ lesson }: LessonViewProps) {
             "x",
             "y",
             "rx",
+            "ry",
+            "cx",
+            "cy",
+            "r",
+            "points",
+            "x1",
+            "y1",
+            "x2",
+            "y2",
             "d",
+            "xmlns",
+            "data-illustration",
+            "data-illustration-preview",
+            "data-video-block",
+            "data-video-id",
+            "data-video-src",
+            "data-scene",
+            "data-kind",
+            "data-width",
+            "data-width-ratio",
+            "data-height",
+            "data-x",
+            "data-y",
+            "data-fill",
+            "data-stroke",
+            "data-stroke-width",
         ],
     }
 );
+
+    useEffect(() => {
+        const root = contentRef.current;
+        if (!root) return;
+
+        let cancelled = false;
+        const cleanupVideos = mountLessonVideos(root, lesson.id);
+async function renderIllustrations() {
+
+            const illustrations = Array.from(
+                root!.querySelectorAll<HTMLElement>("[data-illustration][data-scene]")
+            );
+
+            await Promise.all(illustrations.map(async (container) => {
+                try {
+                    const scene = JSON.parse(container.getAttribute("data-scene") || "");
+                    if (!Array.isArray(scene.elements)) return;
+
+                    const elements = scene.elements.filter(
+                        (element: any) => element && element.isDeleted !== true
+                    );
+
+                    if (!elements.length) {
+                        container.replaceChildren();
+                        return;
+                    }
+
+                    const svg = await exportToSvg({
+                        elements,
+                        appState: {
+                            ...(scene.appState || {}),
+                            exportBackground: false
+                        },
+                        files: scene.files || {},
+                        exportPadding: 16,
+                        skipInliningFonts: true
+                    });
+
+                    if (cancelled) return;
+
+                    svg.setAttribute("role", "img");
+                    svg.setAttribute("aria-label", "Lesson illustration");
+                    svg.style.display = "block";
+                    // Fill the lesson content workspace at every screen size.
+                    svg.style.width = "100%";
+                    svg.style.height = "auto";
+                    svg.style.maxWidth = "none";
+                    svg.style.flex = "none";
+
+                    container.style.display = "block";
+                    container.style.height = "auto";
+                    container.style.minHeight = "0";
+                    container.style.minWidth = "0";
+                    container.style.width = "100%";
+                    container.style.maxWidth = "100%";
+                    container.style.overflowX = "auto";
+                    container.style.overflowY = "hidden";
+                    container.style.boxSizing = "border-box";
+                    container.replaceChildren(svg);
+
+                } catch (error) {
+                    console.error("Could not render lesson illustration:", error);
+                }
+            }));
+        }
+
+        void renderIllustrations();
+
+        return () => {
+            cancelled = true;
+            cleanupVideos();
+        };
+    }, [safeContent, lesson.id]);
+
 
     return (
         <article className="lesson-view">
@@ -953,6 +1093,7 @@ function LessonView({ lesson }: LessonViewProps) {
 
            <div
     className="lesson-content"
+    ref={contentRef}
     onClick={handleLessonContentClick}
     dangerouslySetInnerHTML={{ __html: safeContent }}
 />
@@ -961,3 +1102,22 @@ function LessonView({ lesson }: LessonViewProps) {
 }
 
 export default LessonView;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

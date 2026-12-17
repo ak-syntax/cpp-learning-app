@@ -15,22 +15,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "42px",
-                  "color": "#ffffff",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#ff0000"
-                }
-              }
-            ],
             "text": "Lesson 2: Structure of a C++ Program"
           }
         ]
@@ -40,27 +24,11 @@
         "attrs": {
           "indent": 0,
           "textAlign": null,
-          "level": 2
+          "level": 1
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "26px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              }
-            ],
             "text": "1. Introduction"
           }
         ]
@@ -75,26 +43,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "16px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              }
-            ],
-            "text": "Every C++ program follows a particular structure. Even a simple program that displays one sentence on the screen contains several important parts."
+            "text": "Every C++ program follows a particular structure. Even a simple program that displays one sentence on the screen contains several important parts. Understanding these parts is essential because they determine how the compiler processes the program and how the computer executes it. In this lesson, we will examine the structure of a C++ program, understand the purpose of its components, and learn how to write a well-organized program."
           }
         ]
       },
@@ -108,85 +57,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "16px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              }
-            ],
-            "text": "Understanding these parts is essential because they determine how the compiler processes the program and how the computer executes it."
-          }
-        ]
-      },
-      {
-        "type": "paragraph",
-        "attrs": {
-          "indent": 0,
-          "paragraphStyle": "normal",
-          "textAlign": null
-        },
-        "content": [
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "16px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              }
-            ],
-            "text": "In this lesson, we will examine the structure of a C++ program, understand the purpose of its components, and learn how to write a well-organized program."
-          }
-        ]
-      },
-      {
-        "type": "paragraph",
-        "attrs": {
-          "indent": 0,
-          "paragraphStyle": "normal",
-          "textAlign": null
-        },
-        "content": [
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "italic"
-              }
-            ],
             "text": "By the end of this lesson, you should be able to:"
           }
         ]
@@ -210,19 +80,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Identify the main parts of a C++ program."
                   }
                 ]
@@ -245,19 +102,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Understand the purpose of header files."
                   }
                 ]
@@ -280,46 +124,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "Explain the role of the "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "main()"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " function."
+                    "text": "Explain the role of the main() function."
                   }
                 ]
               }
@@ -341,19 +146,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Understand statements, expressions, and code blocks."
                   }
                 ]
@@ -376,19 +168,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Use comments to document your code."
                   }
                 ]
@@ -411,19 +190,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Arial"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Write and understand a basic C++ program."
                   }
                 ]
@@ -442,28 +208,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "28px",
-                  "color": "#ffffff",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#000000"
-                }
-              }
-            ],
             "text": "2. A Basic C++ Program"
           }
         ]
@@ -478,19 +222,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Consider the following program:"
           }
         ]
@@ -517,22 +248,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "superscript"
-              }
-            ],
             "text": "This program displays:"
           }
         ]
@@ -559,22 +274,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "subscript"
-              }
-            ],
             "text": "Although the program is short, it contains several different components."
           }
         ]
@@ -589,19 +288,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Let's examine them one by one."
           }
         ]
@@ -610,25 +296,12 @@
         "type": "heading",
         "attrs": {
           "indent": 0,
-          "textAlign": "right",
+          "textAlign": "left",
           "level": 2
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "32px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "3. Header Files"
           }
         ]
@@ -638,24 +311,11 @@
         "attrs": {
           "indent": 0,
           "paragraphStyle": "normal",
-          "textAlign": "center"
+          "textAlign": "left"
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "A header file provides declarations that allow a program to use particular features of the C++ standard library or other libraries."
           }
         ]
@@ -665,24 +325,11 @@
         "attrs": {
           "indent": 0,
           "paragraphStyle": "normal",
-          "textAlign": null
+          "textAlign": "left"
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "In our example:"
           }
         ]
@@ -709,52 +356,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": "The "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "#include"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": " directive tells the preprocessor to include the contents of the specified header for compilation."
+            "text": "The #include directive tells the preprocessor to include the contents of the specified header for compilation."
           }
         ]
       },
@@ -768,52 +370,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": "The name "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "iostream"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": " stands for input/output stream. It provides facilities for performing input and output operations."
+            "text": "The name iostream stands for input/output stream. It provides facilities for performing input and output operations."
           }
         ]
       },
@@ -827,19 +384,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "For example, it provides:"
           }
         ]
@@ -858,34 +402,12 @@
                 "attrs": {
                   "indent": 0,
                   "paragraphStyle": "normal",
-                  "textAlign": "right"
+                  "textAlign": "left"
                 },
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "cout"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " for displaying output."
+                    "text": "cout for displaying output."
                   }
                 ]
               }
@@ -902,34 +424,12 @@
                 "attrs": {
                   "indent": 0,
                   "paragraphStyle": "normal",
-                  "textAlign": "right"
+                  "textAlign": "left"
                 },
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "cin"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " for receiving input."
+                    "text": "cin for receiving input."
                   }
                 ]
               }
@@ -946,34 +446,46 @@
                 "attrs": {
                   "indent": 0,
                   "paragraphStyle": "normal",
-                  "textAlign": "right"
+                  "textAlign": "left"
                 },
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "cerr"
-                  },
+                    "text": "cerr for displaying error messages."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "videoBlock",
+        "attrs": {
+          "src": "",
+          "videoId": "3dbb6621-fee3-486f-a02b-3a7f65ecb7aa"
+        }
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "attrs": {
+              "indent": 0
+            },
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "indent": 0,
+                  "paragraphStyle": "normal",
+                  "textAlign": "left"
+                },
+                "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " for displaying error messages."
+                    "text": "clog for displaying diagnostic messages."
                   }
                 ]
               }
@@ -990,68 +502,11 @@
                 "attrs": {
                   "indent": 0,
                   "paragraphStyle": "normal",
-                  "textAlign": "right"
+                  "textAlign": "left"
                 },
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "clog"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " for displaying diagnostic messages."
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "listItem",
-            "attrs": {
-              "indent": 0
-            },
-            "content": [
-              {
-                "type": "paragraph",
-                "attrs": {
-                  "indent": 0,
-                  "paragraphStyle": "normal",
-                  "textAlign": null
-                },
-                "content": [
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Without including the appropriate header, the compiler may not recognize the library features we want to use."
                   }
                 ]
@@ -1069,24 +524,11 @@
                 "attrs": {
                   "indent": 0,
                   "paragraphStyle": "normal",
-                  "textAlign": null
+                  "textAlign": "left"
                 },
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Other commonly used headers include:"
                   }
                 ]
@@ -1131,19 +573,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Example:"
           }
         ]
@@ -1161,6 +590,13 @@
         ]
       },
       {
+        "type": "videoBlock",
+        "attrs": {
+          "src": "",
+          "videoId": "011704f6-c072-4763-9785-113e558a9ef6"
+        }
+      },
+      {
         "type": "paragraph",
         "attrs": {
           "indent": 0,
@@ -1170,98 +606,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "Here, "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "<iostream>"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " provides input/output functionality, while "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "<string>"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " provides the "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "string"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " type."
+            "text": "Here, <iostream> provides input/output functionality, while <string> provides the string type."
           }
         ]
       },
@@ -1275,19 +620,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "4. The Using Namespace Declaration"
           }
         ]
@@ -1302,19 +634,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Consider this line:"
           }
         ]
@@ -1341,46 +660,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The C++ standard library places many of its names inside a namespace called "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "std"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "."
+            "text": "The C++ standard library places many of its names inside a namespace called std."
           }
         ]
       },
@@ -1394,124 +674,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "For example, "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "cout"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": ", "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "cin"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": ", and "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "endl"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " belong to the "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "std"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " namespace."
+            "text": "For example, cout, cin, and endl belong to the std namespace."
           }
         ]
       },
@@ -1525,19 +688,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Without the using declaration, we write:"
           }
         ]
@@ -1564,19 +714,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "With the declaration:"
           }
         ]
@@ -1603,19 +740,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Both approaches allow us to use the standard output stream."
           }
         ]
@@ -1633,19 +757,6 @@
             "content": [
               {
                 "type": "text",
-                "marks": [
-                  {
-                    "type": "textStyle",
-                    "attrs": {
-                      "fontSize": "22px",
-                      "color": null,
-                      "fontFamily": null
-                    }
-                  },
-                  {
-                    "type": "italic"
-                  }
-                ],
                 "text": "Important: using namespace std; is convenient for small learning examples, but using it indiscriminately in large projects can cause naming conflicts. Writing std::cout explicitly is often preferable in larger programs."
               }
             ]
@@ -1662,19 +773,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "5. The Main Function"
           }
         ]
@@ -1689,46 +787,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "main()"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " function is the entry point of a normal C++ program."
+            "text": "The main() function is the entry point of a normal C++ program."
           }
         ]
       },
@@ -1742,19 +801,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Execution begins at the beginning of this function."
           }
         ]
@@ -1769,19 +815,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Example:"
           }
         ]
@@ -1808,19 +841,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Let's understand its components."
           }
         ]
@@ -1835,19 +855,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "5.1 The Return Type"
           }
         ]
@@ -1874,46 +881,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The keyword "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "int"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " indicates that the function returns an integer value."
+            "text": "The keyword int indicates that the function returns an integer value."
           }
         ]
       },
@@ -1927,19 +895,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "This value is returned to the operating system when the program finishes."
           }
         ]
@@ -1954,19 +909,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "5.2 The Function Name"
           }
         ]
@@ -1993,29 +935,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "main"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " is the special name of the program's entry-point function."
+            "text": "main is the special name of the program's entry-point function."
           }
         ]
       },
@@ -2029,46 +949,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "A normal executable program must have exactly one global "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "main()"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " function."
+            "text": "A normal executable program must have exactly one global main() function."
           }
         ]
       },
@@ -2082,19 +963,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "5.3 Parentheses"
           }
         ]
@@ -2121,19 +989,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "The parentheses contain the function's parameters."
           }
         ]
@@ -2148,19 +1003,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "In this example, the function does not receive any parameters."
           }
         ]
@@ -2175,19 +1017,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "You may also encounter this form:"
           }
         ]
@@ -2214,19 +1043,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "This form allows a program to receive command-line arguments. We will study it later."
           }
         ]
@@ -2241,19 +1057,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "5.4 Curly Braces"
           }
         ]
@@ -2280,19 +1083,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Curly braces define the body of the function."
           }
         ]
@@ -2307,19 +1097,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "The statements inside these braces form a block of code."
           }
         ]
@@ -2334,72 +1111,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The opening brace "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "{"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " marks the beginning of the block, while the closing brace "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "}"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " marks its end."
+            "text": "The opening brace { marks the beginning of the block, while the closing brace } marks its end."
           }
         ]
       },
@@ -2413,19 +1125,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "6. Statements and Semicolons"
           }
         ]
@@ -2440,19 +1139,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "A statement is an instruction that tells the program to perform an operation."
           }
         ]
@@ -2467,46 +1153,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "Most ordinary C++ statements end with a semicolon ("
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": ";"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": ")."
+            "text": "Most ordinary C++ statements end with a semicolon (;)."
           }
         ]
       },
@@ -2520,19 +1167,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Examples:"
           }
         ]
@@ -2559,19 +1193,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Each of these is a separate statement."
           }
         ]
@@ -2586,19 +1207,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Consider this example:"
           }
         ]
@@ -2625,19 +1233,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "The function contains three statements."
           }
         ]
@@ -2652,19 +1247,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Remember: Forgetting a semicolon is a common beginner mistake and can produce a compilation error."
           }
         ]
@@ -2679,19 +1261,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "7. Expressions"
           }
         ]
@@ -2706,19 +1275,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "An expression is a combination of values, variables, and operators that produces a result."
           }
         ]
@@ -2733,19 +1289,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Examples:"
           }
         ]
@@ -2796,19 +1339,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Expressions can be used inside statements."
           }
         ]
@@ -2823,19 +1353,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "For example:"
           }
         ]
@@ -2862,46 +1379,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "Here, "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "5 + 3"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " is an expression, and the complete line is a declaration statement that initializes a variable."
+            "text": "Here, 5 + 3 is an expression, and the complete line is a declaration statement that initializes a variable."
           }
         ]
       },
@@ -2915,19 +1393,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Another example:"
           }
         ]
@@ -2954,46 +1419,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The expression "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "10 + 20"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " is evaluated, and the result is displayed."
+            "text": "The expression 10 + 20 is evaluated, and the result is displayed."
           }
         ]
       },
@@ -3007,19 +1433,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "8. Comments in C++"
           }
         ]
@@ -3034,19 +1447,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Comments are notes written inside source code for programmers. They help explain what the code does."
           }
         ]
@@ -3061,19 +1461,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "The compiler does not execute comments as program instructions."
           }
         ]
@@ -3088,52 +1475,20 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "C++ supports two main types of comments."
           }
         ]
       },
       {
-        "type": "paragraph",
+        "type": "heading",
         "attrs": {
           "indent": 0,
-          "paragraphStyle": "no-spacing",
-          "textAlign": "center"
+          "textAlign": "left",
+          "level": 3
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "64px",
-                  "color": "#ff0000",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#00ff2a"
-                }
-              }
-            ],
             "text": "8.1 Single-Line Comments"
           }
         ]
@@ -3148,46 +1503,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "A single-line comment begins with two forward slashes ("
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "//"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": ")."
+            "text": "A single-line comment begins with two forward slashes (//)."
           }
         ]
       },
@@ -3196,57 +1512,12 @@
         "attrs": {
           "indent": 0,
           "paragraphStyle": "normal",
-          "textAlign": "right"
+          "textAlign": "left"
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": "Everything after "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "//"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "strike"
-              }
-            ],
-            "text": " on that line is treated as a comment."
+            "text": "Everything after // on that line is treated as a comment."
           }
         ]
       },
@@ -3260,19 +1531,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Example:"
           }
         ]
@@ -3299,19 +1557,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "8.2 Multi-Line Comments"
           }
         ]
@@ -3326,81 +1571,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "superscript"
-              }
-            ],
-            "text": "A multi-line comment begins with "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "/*"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "superscript"
-              }
-            ],
-            "text": " and ends with "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "*/"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "superscript"
-              }
-            ],
-            "text": "."
+            "text": "A multi-line comment begins with /* and ends with */."
           }
         ]
       },
@@ -3414,25 +1585,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "28px",
-                  "color": "#ffffff",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#000000"
-                }
-              }
-            ],
             "text": "Everything between these symbols is treated as a comment."
           }
         ]
@@ -3447,19 +1599,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Example:"
           }
         ]
@@ -3486,19 +1625,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Comments are useful for explaining complicated logic, documenting functions, and making programs easier to understand."
           }
         ]
@@ -3513,25 +1639,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": "#0033ff",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#ff0000"
-                }
-              }
-            ],
             "text": "However, avoid writing comments that simply repeat obvious code."
           }
         ]
@@ -3546,19 +1653,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "9. The Return Statement"
           }
         ]
@@ -3573,46 +1667,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "return"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " statement ends a function and optionally sends a value back to the function's caller."
+            "text": "The return statement ends a function and optionally sends a value back to the function's caller."
           }
         ]
       },
@@ -3652,46 +1707,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "The value "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "0"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " conventionally indicates that the program completed successfully."
+            "text": "The value 0 conventionally indicates that the program completed successfully."
           }
         ]
       },
@@ -3708,22 +1724,6 @@
             "content": [
               {
                 "type": "text",
-                "marks": [
-                  {
-                    "type": "textStyle",
-                    "attrs": {
-                      "fontSize": "14px",
-                      "color": null,
-                      "fontFamily": "Verdana"
-                    }
-                  },
-                  {
-                    "type": "italic"
-                  },
-                  {
-                    "type": "underline"
-                  }
-                ],
                 "text": "A nonzero return value is commonly used to indicate that an error or another unusual condition occurred."
               }
             ]
@@ -3740,19 +1740,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Example:"
           }
         ]
@@ -3779,72 +1766,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "In modern C++, reaching the closing brace of "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "main()"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": " without an explicit return statement is equivalent to returning "
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "code"
-              }
-            ],
-            "text": "0"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "."
+            "text": "In modern C++, reaching the closing brace of main() without an explicit return statement is equivalent to returning 0."
           }
         ]
       },
@@ -3871,46 +1793,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "Nevertheless, writing "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "return 0;"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " is useful while learning because it makes the program's ending explicit."
+                    "text": "Nevertheless, writing return 0; is useful while learning because it makes the program's ending explicit."
                   }
                 ]
               }
@@ -3928,19 +1811,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "34px",
-                  "color": "#4d70ff",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "10. Understanding the Complete Program"
           }
         ]
@@ -3955,19 +1825,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Now let's combine everything we have learned."
           }
         ]
@@ -3994,19 +1851,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Output:"
           }
         ]
@@ -4033,19 +1877,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Notice how each part has a specific responsibility:"
           }
         ]
@@ -4073,29 +1904,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "#include <iostream>"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " provides input/output functionality."
+                    "text": "#include <iostream> provides input/output functionality."
                   }
                 ]
               }
@@ -4117,55 +1926,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "using namespace std;"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " allows us to use standard library names without repeatedly writing "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "std::"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "."
+                    "text": "using namespace std; allows us to use standard library names without repeatedly writing std::."
                   }
                 ]
               }
@@ -4187,29 +1948,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "int main()"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " defines the program's entry point."
+                    "text": "int main() defines the program's entry point."
                   }
                 ]
               }
@@ -4231,19 +1970,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Curly braces define the function body."
                   }
                 ]
@@ -4266,29 +1992,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "cout"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " displays information."
+                    "text": "cout displays information."
                   }
                 ]
               }
@@ -4310,19 +2014,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Comments explain parts of the source code."
                   }
                 ]
@@ -4345,29 +2036,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "return 0;"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " indicates successful completion."
+                    "text": "return 0; indicates successful completion."
                   }
                 ]
               }
@@ -4389,19 +2058,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "32px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "11. Basic Rules for Writing C++ Programs"
                   }
                 ]
@@ -4420,19 +2076,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "When writing C++ programs, remember these rules:"
           }
         ]
@@ -4460,98 +2103,7 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": "C++ is case-sensitive. For example, "
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "code"
-                          }
-                        ],
-                        "text": "main"
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": ", "
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "code"
-                          }
-                        ],
-                        "text": "Main"
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": ", and "
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "code"
-                          }
-                        ],
-                        "text": "MAIN"
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": " are different identifiers."
+                        "text": "C++ is case-sensitive. For example, main, Main, and MAIN are different identifiers."
                       }
                     ]
                   }
@@ -4574,19 +2126,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Most statements must end with a semicolon."
                       }
                     ]
@@ -4610,19 +2149,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Opening and closing braces must be properly matched."
                       }
                     ]
@@ -4646,46 +2172,7 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": "A normal executable program must have one global "
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "code"
-                          }
-                        ],
-                        "text": "main()"
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
-                        "text": " function."
+                        "text": "A normal executable program must have one global main() function."
                       }
                     ]
                   }
@@ -4708,19 +2195,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Header files should be included when their declarations are needed."
                       }
                     ]
@@ -4744,19 +2218,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Text values must be enclosed in quotation marks."
                       }
                     ]
@@ -4780,19 +2241,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Comments are ignored as executable instructions."
                       }
                     ]
@@ -4816,19 +2264,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Verdana"
-                            }
-                          },
-                          {
-                            "type": "bold"
-                          }
-                        ],
                         "text": "Use consistent indentation to make code easier to read."
                       }
                     ]
@@ -4849,25 +2284,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "6px",
-                  "color": "#ff0000",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "italic"
-              },
-              {
-                "type": "underline"
-              }
-            ],
             "text": "12. Common Beginner Mistakes"
           }
         ]
@@ -4875,32 +2291,13 @@
       {
         "type": "heading",
         "attrs": {
-          "indent": 8,
+          "indent": 0,
           "textAlign": null,
           "level": 3
         },
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#ff0000"
-                }
-              }
-            ],
             "text": "Mistake 1: Forgetting the semicolon"
           }
         ]
@@ -4915,19 +2312,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Incorrect:"
           }
         ]
@@ -4954,19 +2338,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Correct:"
           }
         ]
@@ -4993,19 +2364,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Mistake 2: Using the wrong capitalization"
           }
         ]
@@ -5020,19 +2378,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Incorrect:"
           }
         ]
@@ -5059,19 +2404,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": "#1eff00",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Correct:"
           }
         ]
@@ -5098,25 +2430,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#ff0000"
-                }
-              }
-            ],
             "text": "Mistake 3: Forgetting the header file"
           }
         ]
@@ -5131,19 +2444,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Incorrect:"
           }
         ]
@@ -5170,37 +2470,7 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": "#1eff00",
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "Correct"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
-            "text": ":"
+            "text": "Correct:"
           }
         ]
       },
@@ -5226,22 +2496,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "subscript"
-              }
-            ],
             "text": "Mistake 4: Missing a closing brace"
           }
         ]
@@ -5256,19 +2510,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Incorrect:"
           }
         ]
@@ -5295,19 +2536,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "34px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Correct:"
           }
         ]
@@ -5334,22 +2562,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "strike"
-              }
-            ],
             "text": "These mistakes may seem small, but they are important to recognize when debugging programs."
           }
         ]
@@ -5364,19 +2576,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "13. Lesson Summary"
           }
         ]
@@ -5391,22 +2590,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "underline"
-              }
-            ],
             "text": "In this lesson, we studied the basic structure of a C++ program."
           }
         ]
@@ -5421,19 +2604,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "We learned that:"
           }
         ]
@@ -5461,19 +2631,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Header files provide declarations for library functionality."
                   }
                 ]
@@ -5496,46 +2653,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "The "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "iostream"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " header supports standard input and output."
+                    "text": "The iostream header supports standard input and output."
                   }
                 ]
               }
@@ -5557,46 +2675,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "The "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "std"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " namespace contains standard library names."
+                    "text": "The std namespace contains standard library names."
                   }
                 ]
               }
@@ -5618,46 +2697,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "The "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "main()"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " function is the entry point of a normal executable program."
+                    "text": "The main() function is the entry point of a normal executable program."
                   }
                 ]
               }
@@ -5679,19 +2719,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Curly braces define blocks of code."
                   }
                 ]
@@ -5714,19 +2741,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Statements represent instructions and generally end with semicolons."
                   }
                 ]
@@ -5749,19 +2763,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "8px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Expressions produce values."
                   }
                 ]
@@ -5784,19 +2785,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "48px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Comments document source code."
                   }
                 ]
@@ -5819,46 +2807,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "The "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "return"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " statement ends a function and returns a value."
+                    "text": "The return statement ends a function and returns a value."
                   }
                 ]
               }
@@ -5876,25 +2825,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              },
-              {
-                "type": "highlight",
-                "attrs": {
-                  "color": "#007031"
-                }
-              }
-            ],
             "text": "Understanding these components gives us a strong foundation for writing larger C++ programs."
           }
         ]
@@ -5909,19 +2839,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "14. Practice Exercises"
           }
         ]
@@ -5936,19 +2853,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Exercise 1: Identify the Components"
           }
         ]
@@ -5989,19 +2893,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Identify:"
           }
         ]
@@ -6029,19 +2920,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The header file."
                   }
                 ]
@@ -6064,19 +2942,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The namespace declaration."
                   }
                 ]
@@ -6099,19 +2964,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The function name."
                   }
                 ]
@@ -6134,19 +2986,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The function return type."
                   }
                 ]
@@ -6169,19 +3008,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The output statement."
                   }
                 ]
@@ -6204,19 +3030,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Courier New"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "The return statement."
                   }
                 ]
@@ -6235,19 +3048,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Courier New"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Exercise 2: Predict the Output"
           }
         ]
@@ -6262,19 +3062,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "What will this program display?"
           }
         ]
@@ -6301,19 +3088,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Exercise 3: Find the Errors"
           }
         ]
@@ -6328,19 +3102,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "30px",
-                  "color": null,
-                  "fontFamily": "Times New Roman"
-                }
-              },
-              {
-                "type": "italic"
-              }
-            ],
             "text": "The following program contains several errors. Identify and correct them."
           }
         ]
@@ -6367,19 +3128,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Exercise 4: Write a Program"
           }
         ]
@@ -6394,19 +3142,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Write a C++ program that displays the following information:"
           }
         ]
@@ -6433,19 +3168,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Requirements:"
           }
         ]
@@ -6473,19 +3195,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
                         "text": "Include the required header file."
                       }
                     ]
@@ -6509,46 +3218,7 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
-                        "text": "Use a valid "
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "code"
-                          }
-                        ],
-                        "text": "main()"
-                      },
-                      {
-                        "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
-                        "text": " function."
+                        "text": "Use a valid main() function."
                       }
                     ]
                   }
@@ -6571,19 +3241,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
                         "text": "Display each item on a separate line."
                       }
                     ]
@@ -6607,19 +3264,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
                         "text": "Include at least two comments."
                       }
                     ]
@@ -6643,19 +3287,6 @@
                     "content": [
                       {
                         "type": "text",
-                        "marks": [
-                          {
-                            "type": "textStyle",
-                            "attrs": {
-                              "fontSize": "22px",
-                              "color": null,
-                              "fontFamily": "Times New Roman"
-                            }
-                          },
-                          {
-                            "type": "italic"
-                          }
-                        ],
                         "text": "End the program correctly."
                       }
                     ]
@@ -6676,19 +3307,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Exercise 5: Explain the Code"
           }
         ]
@@ -6703,19 +3321,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "Explain what each line does in the following program:"
           }
         ]
@@ -6742,19 +3347,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "15. Knowledge Check"
           }
         ]
@@ -6779,19 +3371,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Which function serves as the entry point of a normal C++ executable program?"
                   }
                 ]
@@ -6815,46 +3394,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "What is the purpose of "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "#include <iostream>"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "?"
+                    "text": "What is the purpose of #include <iostream>?"
                   }
                 ]
               }
@@ -6877,46 +3417,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "What does "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "using namespace std;"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " allow us to do?"
+                    "text": "What does using namespace std; allow us to do?"
                   }
                 ]
               }
@@ -6939,19 +3440,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Which symbol terminates most C++ statements?"
                   }
                 ]
@@ -6975,19 +3463,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "What is the purpose of curly braces?"
                   }
                 ]
@@ -7011,19 +3486,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "What is the difference between a single-line and a multi-line comment?"
                   }
                 ]
@@ -7047,46 +3509,7 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": "What does "
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "code"
-                      }
-                    ],
-                    "text": "return 0;"
-                  },
-                  {
-                    "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
-                    "text": " conventionally indicate?"
+                    "text": "What does return 0; conventionally indicate?"
                   }
                 ]
               }
@@ -7109,19 +3532,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "Is C++ case-sensitive?"
                   }
                 ]
@@ -7145,19 +3555,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "What is an expression?"
                   }
                 ]
@@ -7181,19 +3578,6 @@
                 "content": [
                   {
                     "type": "text",
-                    "marks": [
-                      {
-                        "type": "textStyle",
-                        "attrs": {
-                          "fontSize": "22px",
-                          "color": null,
-                          "fontFamily": "Verdana"
-                        }
-                      },
-                      {
-                        "type": "bold"
-                      }
-                    ],
                     "text": "What happens if a required header file is missing?"
                   }
                 ]
@@ -7212,19 +3596,6 @@
         "content": [
           {
             "type": "text",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "22px",
-                  "color": null,
-                  "fontFamily": "Verdana"
-                }
-              },
-              {
-                "type": "bold"
-              }
-            ],
             "text": "End of Lesson 2"
           }
         ]
@@ -7232,5 +3603,5 @@
     ]
   },
   "created_at": "2026-12-02T18:46:25.897Z",
-  "updated_at": "2026-12-02T19:06:12.040Z"
+  "updated_at": "2026-12-17T18:51:31.830Z"
 }

@@ -1,0 +1,24 @@
+﻿.editor-document .tiptap table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 20px 0;
+    border: 1px solid #8994a3;
+}
+
+.editor-document .tiptap td,
+.editor-document .tiptap th {
+    min-width: 1em;
+    padding: 10px;
+    border: 1px solid #8994a3;
+    vertical-align: top;
+}
+
+.editor-document .tiptap th {
+    background: #e8edf4;
+    font-weight: 650;
+}
+
+.editor-document .tiptap .selectedCell {
+    background: #cfe0ff;
+}
